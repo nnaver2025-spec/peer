@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13 02:02:10",
+  "generated_at": "2026-12-13 15:54:24",
   "interval_hours": 2,
   "lookback_days": 3,
   "us_index_lookback_days": 7,
@@ -46,15 +46,15 @@
     }
   ],
   "market": {
-    "score": 56.7,
+    "score": 58.1,
     "zone": "greed",
     "label": "탐욕",
-    "greed_total": 17,
+    "greed_total": 18,
     "fear_total": 13,
-    "hits": 30,
-    "total_posts": 325,
-    "hot_posts": 20,
-    "dropped_posts": 2,
+    "hits": 31,
+    "total_posts": 338,
+    "hot_posts": 22,
+    "dropped_posts": 3,
     "stocks": 31,
     "greed_leaning": 4,
     "fear_leaning": 5,
@@ -64,6 +64,7 @@
         "떡상": 4,
         "상한가": 3,
         "상승": 2,
+        "불장": 1,
         "반등": 1,
         "호재": 1,
         "급등": 1,
@@ -79,6 +80,15 @@
       }
     },
     "sectors": [
+      {
+        "sector": "반도체",
+        "stocks": 7,
+        "greed_total": 7,
+        "fear_total": 3,
+        "hits": 10,
+        "score": 70.0,
+        "zone": "greed"
+      },
       {
         "sector": "AI인프라",
         "stocks": 4,
@@ -121,15 +131,6 @@
         "greed_total": 1,
         "fear_total": 1,
         "hits": 2,
-        "score": null,
-        "zone": null
-      },
-      {
-        "sector": "반도체",
-        "stocks": 7,
-        "greed_total": 6,
-        "fear_total": 3,
-        "hits": 9,
         "score": null,
         "zone": null
       },
@@ -234,17 +235,17 @@
         "stock": "대신증권"
       },
       {
-        "title": "삼양식품신고가 갱신",
-        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&page=3&divpage=1&search_type=sub_memo&keyword=%BB%EF%BE%E7%BD%C4%C7%B0&no=304314",
-        "source": "ppomppu",
+        "title": "삼성전자 2027년 대떡상 시나리오.txt",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4089158&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
+        "source": "dc_krstock",
         "greed": [
-          "신고가"
+          "떡상"
         ],
         "fear": [],
-        "views": 3415,
-        "votes": null,
-        "comments": 15,
-        "stock": "삼양식품"
+        "views": 636,
+        "votes": 4,
+        "comments": 10,
+        "stock": "삼성전자"
       },
       {
         "title": "삼양식품, 지앤에프 인수, 불닭소스 에스앤디 떡락 중 -18% ㄷ ㄷ",
@@ -260,17 +261,17 @@
         "stock": "삼양식품"
       },
       {
-        "title": "삼성전자일주일째 공매도 줄어들고 있는데 추세 상승전환으로 생각됩니다.",
-        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&page=3&divpage=1&search_type=sub_memo&keyword=%BB%EF%BC%BA%C0%FC%C0%DA&no=466330",
+        "title": "삼양식품신고가 갱신",
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&page=3&divpage=1&search_type=sub_memo&keyword=%BB%EF%BE%E7%BD%C4%C7%B0&no=304314",
         "source": "ppomppu",
         "greed": [
-          "상승"
+          "신고가"
         ],
         "fear": [],
-        "views": 1780,
-        "votes": 1,
-        "comments": 13,
-        "stock": "삼성전자"
+        "views": 3415,
+        "votes": null,
+        "comments": 15,
+        "stock": "삼양식품"
       },
       {
         "title": "삼성전자sk하이닉스 손절들 많이 나오겠네요",
@@ -286,16 +287,16 @@
         "stock": "삼성전자"
       },
       {
-        "title": "삼성전자 2027년 대떡상 시나리오.txt",
-        "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4089158&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
-        "source": "dc_krstock",
+        "title": "삼성전자일주일째 공매도 줄어들고 있는데 추세 상승전환으로 생각됩니다.",
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&page=3&divpage=1&search_type=sub_memo&keyword=%BB%EF%BC%BA%C0%FC%C0%DA&no=466330",
+        "source": "ppomppu",
         "greed": [
-          "떡상"
+          "상승"
         ],
         "fear": [],
-        "views": 489,
-        "votes": 4,
-        "comments": 8,
+        "views": 1780,
+        "votes": 1,
+        "comments": 13,
         "stock": "삼성전자"
       },
       {
@@ -418,10 +419,6 @@
       }
     ],
     "history": [
-      {
-        "ts": "2026-11-25 23:02",
-        "score": 51.5
-      },
       {
         "ts": "2026-11-26 07:49",
         "score": 60.0
@@ -561,6 +558,10 @@
       {
         "ts": "2026-12-13 01:56",
         "score": 56.7
+      },
+      {
+        "ts": "2026-12-13 15:48",
+        "score": 58.1
       }
     ],
     "daily": [
@@ -711,8 +712,8 @@
       },
       {
         "date": "2026-12-13",
-        "score": 56.7,
-        "n": 1
+        "score": 57.4,
+        "n": 2
       }
     ]
   },
@@ -758,39 +759,58 @@
   "news": {
     "lookback_days": 3,
     "min_hits": 8,
-    "score": 56.2,
-    "zone": "greed",
-    "label": "탐욕",
-    "positive_total": 99,
-    "negative_total": 77,
-    "total": 337,
+    "score": 50.0,
+    "zone": "neutral",
+    "label": "중립",
+    "positive_total": 80,
+    "negative_total": 80,
+    "total": 307,
     "sectors": [
       {
         "sector": "로봇",
-        "total": 49,
-        "hits": 31,
-        "positive_total": 26,
-        "negative_total": 5,
-        "score": 83.9,
+        "total": 44,
+        "hits": 29,
+        "positive_total": 28,
+        "negative_total": 1,
+        "score": 96.6,
         "zone": "extreme_greed",
         "label": "극단적 탐욕",
         "positive_counts": {
+          "강세": 8,
           "기대감": 7,
-          "강세": 5,
-          "상승": 5,
-          "수혜": 3,
+          "상승": 4,
+          "급등": 3,
+          "수혜": 2,
           "상한가": 2,
           "랠리": 1,
-          "급등": 1,
-          "반등": 1,
           "호재": 1
         },
         "negative_counts": {
-          "적자": 2,
-          "하락": 2,
-          "악재": 1
+          "하락": 1
         },
         "positive": [
+          {
+            "title": "에스비비테크·에스피지, 미국 공급망 재편 기대에 주가 20%대 상승 - Traders Union",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYlNySGNEVmF3b3owUlBpTk9UdnNsNHJwb3BXbjhmUnVpSVVUNFpsZ2ExNllXNllQd1l2cmdLbDlfa2gzWjEyZ1p2dElISS1mcFR1dkc0MEpFVWN0eUoydkQ0aUhsZnF5TGJhN0VlOXpZV0hfbzVZYWdrYTdKZmJkaXdORmcxa01xWWktZ1psQll0Zw?oc=5",
+            "source": "Traders Union",
+            "provider": "google",
+            "published": "2026-12-13T09:19:25+00:00",
+            "positive": [
+              "상승"
+            ],
+            "negative": []
+          },
+          {
+            "title": "에스피지·에스비비테크 한 주 새 20%대 급등…美 공급망 재편 기대에 로봇株 질주 - 서울경제",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FajFIcVNmOFpLUmZhYjRwN3llMEx1ZDhvcWZnUFV0SmNRSER4cnpacTdxa3A3WGo1WDhoMHllTEotUC1BUW5DeWtZX1FIV0FOS3fSAVNBVV95cUxNaWxGSmlRQ1hSd3pQY2dCcVBKUnV0SFk5TDAxT1dfWnhNU1NOSUstb2dtSklSQ0dKLUUtdno4dlgxNmxrMUR4ZnVzc2NZS1BaNFVJTQ?oc=5",
+            "source": "서울경제",
+            "provider": "google",
+            "published": "2026-12-13T09:16:14+00:00",
+            "positive": [
+              "급등"
+            ],
+            "negative": []
+          },
           {
             "title": "삼성發 로봇 랠리 오나…증권가가 찍은 수혜주는 - 뉴스핌",
             "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FLVl6a3RCVFBmdmlwWTlUWkpQdVFMcFlLQ0JQeXROTmN0MWVmOEYwRTJ6S2NFSmY5RGlxcTJkTm9uaVgtY1JuQ0hDaEJBQTJ0Y2s3R09ZSGd1TmdW?oc=5",
@@ -860,6 +880,18 @@
             "negative": []
           },
           {
+            "title": "급락장에도 일부 로봇주는 웃었다…CES 기대감에 강세 - SBS Biz",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNSExpbm9kdHJwRm96amJzcGJmQkpjRW1YRGNNaXpTRUJuc2h6RlVud2p4djF2S3U3UzJuTHM1eE5UWEZNYnVma21OcFNnZTJJZDBJ0gFYQVVfeXFMUHd0Z2NrdWZFT21iS1QwRjM0b1RMZUlJSGpPdDNkMUJGTEwtT2ZaVi1iaEtRa0d0TzB0OHUxSVVMVVBUMkVObGdHSlR6Z1ZiMVlLeDBKTUFfbg?oc=5",
+            "source": "SBS Biz",
+            "provider": "google",
+            "published": "2026-12-11T07:39:00+00:00",
+            "positive": [
+              "강세",
+              "기대감"
+            ],
+            "negative": []
+          },
+          {
             "title": "증시 급락에도 로봇주 질주…CES 2027 기대감 반영 - 재경일보",
             "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTU0FEVFhHazNQTS1LSUtFMGIwV3UycXZmRHhVdVJRSWNmY0VZWjVwZV9JUkdGaDFPOUo1NTdBbkMycGNQWTh4YlF5OA?oc=5",
             "source": "재경일보",
@@ -869,98 +901,15 @@
               "기대감"
             ],
             "negative": []
-          },
-          {
-            "title": "[특징주] 지수 급락에도…AI·로봇주, CES 기대감에 강세 마감(종합) - 연합뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pYWFBcU1JZWljeWtnbmVnNlJMazduVFpmajBWRmxIeURkT0tfTE0yOU1ERzd4VkhOTGlzdlJpTmc5Y0pMc29sUXBCOWdUcUhkcG9tMnpKN2xqb1HSAWBBVV95cUxPRGl1Z05ZNTI3UXE2NlAwWkJoS18tcXpZWDhMNlo5M0NENl90MU1rVmphTVVTeXlILTAtXzBxd1Y2N3puS1QxNFIxdUNLM19DVUNiOFBXdWlyS1lDWGo4OWI?oc=5",
-            "source": "연합뉴스",
-            "provider": "google",
-            "published": "2026-12-11T07:10:15+00:00",
-            "positive": [
-              "강세",
-              "기대감"
-            ],
-            "negative": []
-          },
-          {
-            "title": "[특징주] 코스피 하락에도 AI·로봇주 강세 지속…CES 호재 - 한스경제",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxRjJkU29RSGtpcGx6djJ3NkRKM1U2bGprQmROUXNwNkRTUmFKaDlaMm5hVXpfeDNZd1hmTGlxb3R0QzFOM0RxR01XSTZpakZmZ1NQUnhoVmZ6TDlKUzJ0cy02WWlhSE1rdURpdUZqa9IBb0FVX3lxTFBxRjJkU29RSGtpcGx6djJ3NkRKM1U2bGprQmROUXNwNkRTUmFKaDlaMm5hVXpfeDNZd1hmTGlxb3R0QzFOM0RxR01XSTZpakZmZ1NQUnhoVmZ6TDlKUzJ0cy02WWlhSE1rdURpdUZqaw?oc=5",
-            "source": "한스경제",
-            "provider": "google",
-            "published": "2026-12-11T06:04:08+00:00",
-            "positive": [
-              "강세",
-              "호재"
-            ],
-            "negative": []
-          },
-          {
-            "title": "코스피 하락에도 로봇주 주가 급등세 이어져 - 재경일보",
-            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtZ3R4WTVfOFhDRGhCeUU2OVppeGpTQlp2b2RuSG5pNXdCWFliOE1yX216NXI0d0pVeml2LTJudjY1MDF6TjJ3bnRQOA?oc=5",
-            "source": "재경일보",
-            "provider": "google",
-            "published": "2026-12-11T05:19:56+00:00",
-            "positive": [
-              "급등"
-            ],
-            "negative": []
           }
         ],
         "negative": [
           {
-            "title": "로봇주 희비 교차…휴림로봇·현대무벡스 하락, 레인보우로보틱스·두산로보틱스 상승 - CBC뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZdEM3aEpiMklGSmFiT1VsTTFhejNBMmdRc1hLRmkwUG4tOVlsZkp3dEk0TVo2aEJKX2JxQi1CMUJaZk1lenN3OWhaTWZJM1RvVmVzVjQzajdJbDFsaWp3SmdaTlN2QWV3?oc=5",
+            "title": "휴림로봇, 14일 투자경고 해제 예정…52주 최고가 대비 71% 하락 - CBC뉴스",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2NjNra1BCUTYwWVdLY2cxcWdQLVBCbTlyVjUtY0gwNFZjSkRYMmYyMTBkZ0hvWHdoNEpta3FDU0RJMlVBRUNUcmhWcDZCQ0dFUDhnM0VJd0NjaWs2R25vLUhrTEprTDFa?oc=5",
             "source": "CBC뉴스",
             "provider": "google",
-            "published": "2026-12-11T02:08:32+00:00",
-            "positive": [
-              "상승"
-            ],
-            "negative": [
-              "하락"
-            ]
-          },
-          {
-            "title": "“악재 선반영한 코스피, 반등 기회 모색…반도체·로봇 주목” - 뉴스투데이",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pV3JlTzRaSE5nY0xOYll5aFhrd2NxNmlXWGNwVmJNZGowSlE1Nk1GWkxGVXJyWWhWdXQxbW5hS3p1MG4yMUt4MlB4TW9qSE95Rl83X0lkcEVYLU45Y0E?oc=5",
-            "source": "뉴스투데이",
-            "provider": "google",
-            "published": "2026-12-11T00:01:00+00:00",
-            "positive": [
-              "반등"
-            ],
-            "negative": [
-              "악재"
-            ]
-          },
-          {
-            "title": "“내년 로봇 매출 5%·아직 적자인데…시총 2.27조 에스피지에 얹힌 ‘2028년 청구서’” - 뉴스퀘스트",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kazRRaTQ3a1d6NXAxbU55Z2FZSmxNQ244NG1SdzBtOVhZaEp0OWkteDJnemVDZGZsd1hhTkkxSzZnUVRtUVc2VjdYLTI2NmVDSXl4S1BjRzVGSUVUYTBNUEFha3I1UXlkV3dHWEwwRQ?oc=5",
-            "source": "뉴스퀘스트",
-            "provider": "google",
-            "published": "2026-12-10T08:31:50+00:00",
-            "positive": [],
-            "negative": [
-              "적자"
-            ]
-          },
-          {
-            "title": "현대모비스 | 램프사업 매각과 로봇사업 확대, 전동화 적자 축소가 이익 개선의 핵심 - 네이버 프리미엄콘텐츠",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcnF2eDI4ZUkyeXRUWG5MZHlVbXVvT2kwQ0U0Q2xDLU5GX25ubDdsSVpWZFA0dTBMUnVGVmlWRjNnOFV6OUJOZTJiRWI5RWJ3dTVnM0lyNVRpY2xyOUgwanVocTVSWlBucHlxWTY0S0JMVEp5TEwyVEhyOGxjSU02Y2Nmc0YzWERZ?oc=5",
-            "source": "네이버 프리미엄콘텐츠",
-            "provider": "google",
-            "published": "2026-12-10T07:39:00+00:00",
-            "positive": [],
-            "negative": [
-              "적자"
-            ]
-          },
-          {
-            "title": "에이엘로봇, 2만원 밑으로 밀려…5.46% 하락 - 잡포스트",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xOU5ZRTBPaVhWWS04aEVWcE93OTZISEFKWE45VkNwbkRYRW5rVElmR0paQko4Z1dRT0VucmhIYkhpcDg0UGtoSFJIM01mdmFvRGZwY0lqLVNGb0tMcDV6aXR2eERSallDbmxPaGFB0gFyQVVfeXFMTUxSNFNPUzhYaDZRMnZuVVhONlV4V294b1FyRExrZlhGMDJTUy1sRUpFenM1VURCSU5JcXdZay0tR1BfN0U2enFpal9kUjhmMTNrVlUxQzdqcEdYM1RqVGV6Qi1jVkVzTjVoLUVZbTRXZ3BR?oc=5",
-            "source": "잡포스트",
-            "provider": "google",
-            "published": "2026-12-10T05:20:17+00:00",
+            "published": "2026-12-13T08:30:00+00:00",
             "positive": [],
             "negative": [
               "하락"
@@ -972,15 +921,16 @@
       {
         "sector": "화학",
         "total": 7,
-        "hits": 2,
+        "hits": 3,
         "positive_total": 0,
-        "negative_total": 2,
+        "negative_total": 3,
         "score": null,
         "zone": null,
         "label": "표본 부족",
         "positive_counts": {},
         "negative_counts": {
           "하락": 1,
+          "하방": 1,
           "우려": 1
         },
         "positive": [],
@@ -1006,27 +956,39 @@
             "negative": [
               "하락"
             ]
+          },
+          {
+            "title": "[리포트 브리핑]롯데정밀화학, '변수가 많은 2027년 vs. 단단한 하방' 목표가 44,000원 - KB증권 - 뉴스핌",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCeW5LZ3czV3pTelZPZzZpd2dWakN6dGZDaDg2OGh6UnlBbFc0QnVXVEZhZnhrVnhkMDdDUDVoajJ5NDc4Z0ZGN3psR3d3LU4xV2JsY205ZWVZZkVn?oc=5",
+            "source": "뉴스핌",
+            "provider": "google",
+            "published": "2026-12-10T23:30:00+00:00",
+            "positive": [],
+            "negative": [
+              "하방"
+            ]
           }
         ],
         "error": null
       },
       {
         "sector": "조선",
-        "total": 30,
-        "hits": 8,
-        "positive_total": 7,
-        "negative_total": 1,
+        "total": 28,
+        "hits": 9,
+        "positive_total": 6,
+        "negative_total": 3,
         "score": null,
         "zone": null,
         "label": "표본 부족",
         "positive_counts": {
           "반등": 3,
           "상승": 2,
-          "기대감": 1,
-          "순매수": 1
+          "기대감": 1
         },
         "negative_counts": {
-          "약세": 1
+          "약세": 1,
+          "급락": 1,
+          "부진": 1
         },
         "positive": [
           {
@@ -1064,20 +1026,31 @@
               "반등"
             ],
             "negative": []
-          },
-          {
-            "title": "美 주식거래 시간 늘자… ‘서학개미’ 순매수 16배 껑충 - IT조선",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHRWlJWld2S3RabC1kemhhR0g3T1hXZGczb2FXS19xY25GRmxCZkpmX0xWTER3c0VYQ0t5bGk1Tl9kVHJoc3BKYWFGYUVuVEZ1VHQ1ckVIdC0yMVdzWkpDMHF2VWI4TDBhbEt6dGZQeW3SAXRBVV95cUxPUk9BczRSWFgyU0taNUtRZ2VPTGU2bVpXeWt5OVRjb0gwaU1ZUEppMmhMdXd5UEkyY2l2QWZhUDBoRVdENXRUSVJfaWtJNDU5ek5qOHdYcE56LXpSLXlIMXFtZDZobTJ4VXNRSHc4XzZJd2hDeg?oc=5",
-            "source": "IT조선",
-            "provider": "google",
-            "published": "2026-12-10T06:03:38+00:00",
-            "positive": [
-              "순매수"
-            ],
-            "negative": []
           }
         ],
         "negative": [
+          {
+            "title": "새 AI모델·매출 부진, 비용 급증, 우군 흔들…사면초가 빠진 오픈AI - 조선일보",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVlsTmFNek5aRmZPS1NUelJIZDVqSDFmWVFnNFljZVdnWGZKM1JYQWZDXzFwSUVrUUU2aW5VSEhMM2xqWUZ0ZE1RVnRteUJsclRtT3dfeTBKX2wwMlJNV09oOFQyVTVFdnB2OHZOSHNCUDFBUFhrLW5Oekl2MmVJZTJFRQ?oc=5",
+            "source": "조선일보",
+            "provider": "google",
+            "published": "2026-12-13T06:48:35+00:00",
+            "positive": [],
+            "negative": [
+              "부진"
+            ]
+          },
+          {
+            "title": "주가 급락에 인재 이탈할까...엔비디아 추가 주식 지급 - 조선일보",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMlJqSHJlbnZsNGxDVHVfUzFEOWRCcl9RWE5YdWxvRkxDdW0tcTFqWWtuSkhlWXVrZjVjZFRmaXBoSnR0aUtaSnp0TEZWdHJITm1zdTczdEJqSkpoVWVrYlZCUzlWWWpVX2tHaTZXZ01jdVRQaURHYWlaTWxUT08zSE1ZVQ?oc=5",
+            "source": "조선일보",
+            "provider": "google",
+            "published": "2026-12-13T04:18:16+00:00",
+            "positive": [],
+            "negative": [
+              "급락"
+            ]
+          },
           {
             "title": "조선주 약세…한화오션·삼성중공업 등 새주 주가 향방은? - CBC뉴스",
             "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GN05WWWJtckF0OElvdUVSTWxPVXhwRndKR0EzeXVWbmQ1Sm1vdXdUYkJjNTVodThEYjl1Z1VLWWNza1dEQVpJMi1hYWw4bjg5Nk5ON1ByWkNyM1FoQVVKTTNBRHNTMkxr?oc=5",
@@ -1094,30 +1067,30 @@
       },
       {
         "sector": "반도체",
-        "total": 82,
-        "hits": 73,
-        "positive_total": 38,
-        "negative_total": 35,
-        "score": 52.1,
-        "zone": "neutral",
-        "label": "중립",
+        "total": 77,
+        "hits": 61,
+        "positive_total": 20,
+        "negative_total": 41,
+        "score": 32.8,
+        "zone": "fear",
+        "label": "공포",
         "positive_counts": {
-          "반등": 12,
-          "상승": 10,
-          "강세": 7,
+          "반등": 10,
           "급등": 5,
-          "호실적": 2,
+          "상승": 3,
           "호재": 1,
           "기대감": 1
         },
         "negative_counts": {
-          "급락": 11,
-          "하락": 9,
+          "급락": 14,
+          "하락": 10,
           "폭락": 4,
           "우려": 4,
           "약세": 3,
           "쇼크": 3,
-          "순매도": 1
+          "손실": 1,
+          "고점": 1,
+          "부진": 1
         },
         "positive": [
           {
@@ -1188,17 +1161,6 @@
             "negative": []
           },
           {
-            "title": "[데일리 머니마켓] 필라델피아 반도체 지수 4.24% 상승 - 빅터뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByR0JkaWh3bk9OUWpoZjB3UGhKN1ZyaUQ2RGdXWllhT0QwVkNrWVgzWU9OZEV1S0piVXZnSElCMmt3VF9adF82ZFd4REV2MUQwb0ZDTEc0bzM0M2NvSVpuc1FrbmFrd0U?oc=5",
-            "source": "빅터뉴스",
-            "provider": "google",
-            "published": "2026-12-11T21:57:53+00:00",
-            "positive": [
-              "상승"
-            ],
-            "negative": []
-          },
-          {
             "title": "반도체 반등에 나스닥 1%↑…\"1월까지 변동성 이어질 것\"[월스트리트in] - 이데일리",
             "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMGM1M0ZmSU5RbktBUTR5bmhkZmFpdkF5QXQ5TkFEeHV4U0xPWjV6dVZLdzNFcm1NQWpGRy1LeWJPMkVJMnJhVEdCSFozWmx3aElEb2NmMzNrQmx3dkR0N1p0TTVfd0pIeGwxMF91QUZlUnBhel9sT1c0dWdKLUdVcg?oc=5",
             "source": "이데일리",
@@ -1234,9 +1196,55 @@
             "negative": [
               "쇼크"
             ]
+          },
+          {
+            "title": "정부 셧다운 표결 앞두고 반도체 및 메모리 섹터 회복하며 미 증시 선물 반등 - TradingKey",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSFR3VjRDRzlrcU9PV2tNc3FpUFRpbmlMVmJUWEpTRXpRU1l0ZGxIRVBzNi04d2dDdU1BV3dsX05RNlRTUE5DQTR3eXZYa1NkeHRJVGRPeEZRS0VoMjNLUklsZWJ5QVloZDN6NmdoRlpoZXlwaGY1UnBBQU9vT0VYZFlyZUVCNGtlcGR0Tkd0Unl4Y1V2YjdkWlBCQTlGdEl4UWRIekNsVGdneWt4dld3UUMwNzBoWGc?oc=5",
+            "source": "TradingKey",
+            "provider": "google",
+            "published": "2026-12-10T18:56:00+00:00",
+            "positive": [
+              "반등"
+            ],
+            "negative": []
           }
         ],
         "negative": [
+          {
+            "title": "미국 레버리지 반도체 ETF, 한국 12조달러 손실 재현 - BeInCrypto",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nLUFCSV92OGMzLW9jUGowNUN0S2dGbDU4LVlDa1BqMUxtbE5SYm9TUnV1OVJqOU1YQ1ptdzRrMWNvUWhzWjhFc2htWVlpTGxFVGlQVjlDZjctNVBWaVBTYWxEUmFYY3VkQjZ1NnpfeEg?oc=5",
+            "source": "BeInCrypto",
+            "provider": "google",
+            "published": "2026-12-13T13:54:23+00:00",
+            "positive": [],
+            "negative": [
+              "손실"
+            ]
+          },
+          {
+            "title": "반도체 하락에 베팅한 서학개미…일주일 만에 '상승 3배'로 급선회 - 한국일보",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCZzJ1T25DSDdEOTNBQ2twRVgyaVVocWNFRUZZVGJaMVJ6MFpSTS03MFdld3FOalJsMFdtMTRJNWhOdWVWYm44cFZkOC1rclFXNDExS0F6cnptTHFYcU5HSktwbllmeWQxVllZTm4yaGlOWFHSAXNBVV95cUxQQmcydU9uQ0g3RDkzQUNrcEVYMmlVaHFjRUVGWVRiWjFSejBaUk0tNzBXZXdxTmpSbDBXbTE0STVoTnVlVmJuOHBWZDgta3JRVzQxMUtBenJ6bUxxWHFOR0pLcG5ZZnlkMVZZWU5uMmhpTlhR?oc=5",
+            "source": "한국일보",
+            "provider": "google",
+            "published": "2026-12-13T06:05:00+00:00",
+            "positive": [
+              "상승"
+            ],
+            "negative": [
+              "하락"
+            ]
+          },
+          {
+            "title": "삼성전자·SK하이닉스 시총 비중 45% 아래로 하락 - 재경일보",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xR3BqZk5Xb0RJaE51aEtPeWdpeHhHWU5Ja2ZBa3Q3RWFtbnVMeTEzcC1oU1ZaUVpnamFqM3Y5cloyc25wYmVkcWhBZw?oc=5",
+            "source": "재경일보",
+            "provider": "google",
+            "published": "2026-12-12T21:12:00+00:00",
+            "positive": [],
+            "negative": [
+              "하락"
+            ]
+          },
           {
             "title": "삼성전자·SK하이닉스 폭락 후 美 반도체 4.24% 급반등…14일 월요일 증시는 - 데일리25",
             "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1QjVweUsxMlRodTRod3FMVVFaMlJhRFlNS0h0anQ3UW0yWVAxUEZmU2Uwa29MbXlZa1BqaEl5UFBTVjU2MmxxUTZfMjU5VjVQZWN2akIzb3hsenBtMUtnb21UbVBENGszUWVELWZn?oc=5",
@@ -1327,66 +1335,69 @@
             "negative": [
               "급락"
             ]
-          },
-          {
-            "title": "[미국주식 분석] 브로드컴 AI반도체 매출 245% 급증, 폭락장 속 주가 선방… 버블 온도는 '경계' - CEO Economy",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPMTFvYnNnNTljajdWeE96TGp0MmZPaHc2MkplejB0cFNKS1Ayb2RaV1pyQ2VNYUNidnptaDBqMlFZcTFMMGJTU3llYnNXb084TnJvWUppdEVQQlRaaXVUcFlNQWhuZw?oc=5",
-            "source": "CEO Economy",
-            "provider": "google",
-            "published": "2026-12-11T15:09:40+00:00",
-            "positive": [],
-            "negative": [
-              "폭락"
-            ]
-          },
-          {
-            "title": "외국인 11월 한국 증시에서 149억 달러 뺐다 : AI 투자 수익성·반도체 실적 우려 - 허프포스트코리아",
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zMjlMYnVJMjhacFhrY3dqYU9MeWxodWNBZktUYm0yY21henBCVHZ3MXFvVmtLRUY5d3F4ckF5LXd5cm5OcWdJUVlkOUxjRHlwR3kwZC1Saw?oc=5",
-            "source": "허프포스트코리아",
-            "provider": "google",
-            "published": "2026-12-11T06:33:05+00:00",
-            "positive": [],
-            "negative": [
-              "우려"
-            ]
-          },
-          {
-            "title": "AI 인프라 투자 우려에 아시아 증시 반도체-기술주 동반 급락세 - 베이비타임즈",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYOUh6WktXTkRSMlZ3Sy1KVlZiX0FyUVVBWE40R0NCNjFGTGh6V2dBa1ZPOENZUEpOOXFFOHFCM2pjeFd6cU9tOFFxV25lOVFSbi1VTU1vUGZEZzdaRzN3M1dBRkFNMWlr?oc=5",
-            "source": "베이비타임즈",
-            "provider": "google",
-            "published": "2026-12-11T05:42:54+00:00",
-            "positive": [],
-            "negative": [
-              "급락",
-              "우려"
-            ]
           }
         ],
         "error": null
       },
       {
         "sector": "지주",
-        "total": 34,
-        "hits": 13,
-        "positive_total": 4,
-        "negative_total": 9,
-        "score": 30.8,
-        "zone": "fear",
-        "label": "공포",
+        "total": 35,
+        "hits": 17,
+        "positive_total": 9,
+        "negative_total": 8,
+        "score": 52.9,
+        "zone": "neutral",
+        "label": "중립",
         "positive_counts": {
-          "급등": 2,
-          "기대감": 1,
-          "상승": 1
+          "급등": 3,
+          "상승": 2,
+          "기대감": 2,
+          "훈풍": 1,
+          "수혜": 1
         },
         "negative_counts": {
           "하락": 4,
-          "목표가 하향": 2,
+          "적자": 1,
           "우려": 1,
-          "순매도": 1,
-          "적자": 1
+          "목표가 하향": 1,
+          "순매도": 1
         },
         "positive": [
+          {
+            "title": "정책 기대감 업은 지주사…저PBR·주주환원 주목 주주환원 기대에 줄상승 - 이투데이",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14aHBQQ3BuVVV1OWZOOFBXZnlRRlZDSEM0Mk9FOENhcUUwWDFnZXJBVkVDU0NFQ1lWanl4VkQzLVV3Mnh6dExuUThuZU4ya1hTN0tXaA?oc=5",
+            "source": "이투데이",
+            "provider": "google",
+            "published": "2026-12-13T09:00:00+00:00",
+            "positive": [
+              "상승",
+              "기대감"
+            ],
+            "negative": []
+          },
+          {
+            "title": "‘주가 누르기 방지법’ 즉효…롯데·세아제강지주·한화 급등[저PBR-지주] - 에너지경제신문",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PYW91dmtiNmVTTFlOV252NTc1Y3VjWVVzVHNSSFduN044Z2dPYTA2YkNSNHFPNmM2MzdvUGZzME1EOXZ1LVVWdm0wUmlCRzdVODIxSE1NODF4clk?oc=5",
+            "source": "에너지경제신문",
+            "provider": "google",
+            "published": "2026-12-13T04:00:00+00:00",
+            "positive": [
+              "급등"
+            ],
+            "negative": []
+          },
+          {
+            "title": "만년 저평가 지주사…정책 훈풍 수혜주는[주末머니] - 아시아경제",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zTzlfOFJ5WVk5dDVfX3hCVjR3TEx4b2FCWXFQaG9UUWRHQ1NaQ2ZTM3pyOVFubUVGUUdTX1YwaEE1cGhFeWJJWmUwTjgxNGtCb25KT01qUGl0MDFiQm9QRg?oc=5",
+            "source": "아시아경제",
+            "provider": "google",
+            "published": "2026-12-11T22:04:00+00:00",
+            "positive": [
+              "훈풍",
+              "수혜"
+            ],
+            "negative": []
+          },
           {
             "title": "'주가 누르기 방지법'에 지주사주 급등…저PBR에 볕들까 - MTN 머니투데이방송",
             "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wSmNnTWtXQWs5SDZBTVFuZFREOENHSjZJemFhS3F6N0xucnpibExhdnR1SmVWMDkxNnQzNkVOS3pqTWtDemV4ajhweW9KejQ5LXFvR3dUdWVDa1hPdXZn?oc=5",
@@ -1468,17 +1479,6 @@
             ]
           },
           {
-            "title": "\"한국금융지주 목표가 하향…중장기 성장 기반은 견조\" -현대차증권 - 비즈트리뷴",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pdUxpYlQ5dnJYdlFfNTJnUU94bUFKb3JXV3FzMVFJQTIzMmRwNkVYQVNXU3dqa0xRNDZNRHNaZUtqc0VfZWFTSHhxRDZIS0FMVDBXUmlYVXhQQUJLS2hLdTlhelM3d3VZb3AzMy1aU3k?oc=5",
-            "source": "비즈트리뷴",
-            "provider": "google",
-            "published": "2026-12-11T02:37:02+00:00",
-            "positive": [],
-            "negative": [
-              "목표가 하향"
-            ]
-          },
-          {
             "title": "현대차證, 한국금융지주 목표가 하향…“바닥 다지는 구간” [이런국장 저런주식] - 서울경제",
             "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15OHdTREx0MzJvY080NG9VNkF5UEpsU051S01LblhyRnJHeS1FN1pFUDEtbUdBUjR6dFVFbEZUXzNQMERiTDJkbGhXSUlpS0xDMVHSAVNBVV95cUxPWnVfSk02UTgybVlwNHljYm1FYjFQV25GMFZJeC05U09MUDNpUEFyaTR6djVVaUhMODhMY0RVbXItOGJUdmVTaGtqSVVuX3FhbWs0Yw?oc=5",
             "source": "서울경제",
@@ -1506,22 +1506,19 @@
       },
       {
         "sector": "광통신",
-        "total": 20,
-        "hits": 18,
-        "positive_total": 7,
-        "negative_total": 11,
-        "score": 38.9,
-        "zone": "fear",
-        "label": "공포",
+        "total": 16,
+        "hits": 13,
+        "positive_total": 3,
+        "negative_total": 10,
+        "score": 23.1,
+        "zone": "extreme_fear",
+        "label": "극단적 공포",
         "positive_counts": {
-          "상승": 4,
-          "강세": 1,
-          "순매수": 1,
-          "급등": 1
+          "상승": 2,
+          "강세": 1
         },
         "negative_counts": {
           "하락": 4,
-          "고점": 1,
           "급락": 1,
           "폭락": 1,
           "쇼크": 1,
@@ -1538,40 +1535,6 @@
             "published": "2026-12-10T19:32:00+00:00",
             "positive": [
               "상승"
-            ],
-            "negative": []
-          },
-          {
-            "title": "[특징주]대한광통신, 코스닥150 편입 앞두고 기관 순매수 1위에 9.82% 상승 - 남도일보",
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mSndISUFZNFZicV9oMFVGM1Z3Z0RvV0hXVllzb0Q4NXNMTVA0dEVrUGNJUExJMUZNdWdKeEY4azc2LXRPZ3A2bEp5bDVvamdVUWdJSnRtUjhSZG15TGRGZml6R3NIOGd6aE0zetIBcEFVX3lxTE9NemNBTG1xY2lRYTVYRndZVmhyVTFnbVljNUNWMFJCam1zTW5wMk9JTGhya2t3dWpEVXlnYU1CUW9yU0dEaDZsLWFKU0xvbEtINE82YXc0TjA3NWFEMm5qdEExNXRnMFNQOW5rS1ZSX20?oc=5",
-            "source": "남도일보",
-            "provider": "google",
-            "published": "2026-12-10T07:36:00+00:00",
-            "positive": [
-              "상승",
-              "순매수"
-            ],
-            "negative": []
-          },
-          {
-            "title": "[마감분석] 대한광통신, 9.82% 상승하며 1만 6천 원대 안착 - 재경일보",
-            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTM3poeXVWUDNwM18tUEE1WWJFOEpKV25MaXhFTHlMbXljY1k0LW1YcFlvdmFzc1lFMXkzOE13amZZZXAtclVQWXRRRQ?oc=5",
-            "source": "재경일보",
-            "provider": "google",
-            "published": "2026-12-10T06:49:54+00:00",
-            "positive": [
-              "상승"
-            ],
-            "negative": []
-          },
-          {
-            "title": "[속보] 대한광통신 주가 12% 급등…정적 VI 발동 - CBC뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHV3ptQmk1dFJuSFVnRWhpbVk1NmE1RzBKSzd4NVBrVENfMmo4ZE1OZTJyZHJPeWszQlFpZ3M1dE1mRlZIUkZQNGEtOWRHdHR1eDh2RDlsUWxhMVZaUFZXckwwTHdrR0la?oc=5",
-            "source": "CBC뉴스",
-            "provider": "google",
-            "published": "2026-12-10T05:08:41+00:00",
-            "positive": [
-              "급등"
             ],
             "negative": []
           }
@@ -1639,7 +1602,7 @@
           },
           {
             "title": "[美증시 특징주] 초고속광통신 장비업체 시에나 '어닝쇼크'에 폭락…수익성 '실망' - 미디어펜",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0V0tyWmlGcjl2X1lWcnZodDJ5SDN1RDFnTmxUdVY3alNydzZGWk1XeDVNd1JWWEs5dkZucmxXZk11NzRyTVV3VzJrb3NRTXBsMWcwS9IBWEFVX3lxTE1RUWZPamdOQTZGbDhDejl3ek8xb1M5bU93TjhUUDY3aGx6c0lZelpuTmRRZ01kbXNaZTQzRmxISFhlVFFqMi1vYlBlNEFobFIxUjFJVlVSX1U?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RUWZPamdOQTZGbDhDejl3ek8xb1M5bU93TjhUUDY3aGx6c0lZelpuTmRRZ01kbXNaZTQzRmxISFhlVFFqMi1vYlBlNEFobFIxUjFJVlVSX1XSAVhBVV95cUxNUVFmT2pnTkE2Rmw4Q3o5d3pPMW9TOW1Pd044VFA2N2hsenNJWXpabk5kUWdNZG1zWmU0M0ZsSEhYZVRRajItb2JQZTRBaGxSMVIxSVZVUl9V?oc=5",
             "source": "미디어펜",
             "provider": "google",
             "published": "2026-12-10T21:05:02+00:00",
@@ -1650,24 +1613,13 @@
               "실망",
               "어닝쇼크"
             ]
-          },
-          {
-            "title": "시에나 실적, 이익은 예상 밑돌고 내년 매출 안내는 33% 성장… 고점 대비 −58% AI 광통신주, 저는 관망합니다 - 네이버 프리미엄콘텐츠",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaFItcU1pdklvczl2QUlJZ0lQRmJVX1JXOG5GdFdINlgwWlZpOThkZDUtQUh3THc2TGdpLUFlZHd0ZHh1WDFvUjU3bzdTMFVuQnpFQzhaWTVNXzZhX0RIeVRwaHpQM0F0ZGczYmRCc0FmZ0hwNGJrWTU0M1Q2RldpVEtJWG1WN1d4Z0oyaXRWZEp5cURR?oc=5",
-            "source": "네이버 프리미엄콘텐츠",
-            "provider": "google",
-            "published": "2026-12-10T13:11:00+00:00",
-            "positive": [],
-            "negative": [
-              "고점"
-            ]
           }
         ],
         "error": null
       },
       {
         "sector": "AI인프라",
-        "total": 23,
+        "total": 17,
         "hits": 10,
         "positive_total": 4,
         "negative_total": 6,
@@ -1676,13 +1628,14 @@
         "label": "공포",
         "positive_counts": {
           "기대감": 1,
+          "상승": 1,
           "수혜": 1,
-          "반등": 1,
-          "훈풍": 1
+          "반등": 1
         },
         "negative_counts": {
-          "하락": 3,
-          "약세": 2,
+          "급락": 2,
+          "하락": 2,
+          "약세": 1,
           "하방": 1
         },
         "positive": [
@@ -1696,30 +1649,20 @@
               "기대감"
             ],
             "negative": []
-          },
-          {
-            "title": "변압기 이어 ESS까지 판 커졌다…HD현대일렉트릭·디케이티 수주 훈풍 - 핀포인트뉴스",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3MFkzaUF5T0ZtOXdjUjhQZ0MtN1BYOWJ0OFduUFBYX1hfdjRtMDY2NzdUZnoyMjRLWERnWEdtc2JrNnVhaWdHTDlOYk9ocjlCRE9DcWR3ZG9tN2FqaDg3ZG1IZ1RRNk1kM01Na0tPUHh5Q0MxTElB0gF3QVVfeXFMUDcwWTNpQXlPRm05d2NSOFBnQy03UFg5YnQ4V25QUFhfWF92NG0wNjY3N1RmejIyNEtYRGdYR21zYms2dWFpZ0dMOU5iT2hyOUJET0NxZHdkb203YWpoODdkbUhnVFE2TWQzTU1rS09QeHlDQzFMSUE?oc=5",
-            "source": "핀포인트뉴스",
-            "provider": "google",
-            "published": "2026-12-10T06:23:55+00:00",
-            "positive": [
-              "훈풍"
-            ],
-            "negative": []
           }
         ],
         "negative": [
           {
-            "title": "전선주 동반 약세…가온전선 9%대 내림, LS마린솔루션 8%대 하락 - CBC뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6ODBrUWFiRmU2cUlGTEIwU21SeHVxUVZZTW1WTUJhNmhvR1JMbGdLU2NLQ01lR181cXIxZHJrdzZTV0NUdTc5MUpBQnpKb053bWRId3VyeVRxWHhJTS1NUFJvc2hCcXVl?oc=5",
+            "title": "한국전력·두산에너빌리티 등 원전 관련주 9종목 희비…코스피 급락 속 3종목 주간 상승 - CBC뉴스",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aM1Eza0dnVlZuU0tHZG9sQWFTb0lPT3hZZDJWd1ViUWZOR3lfMVVMMVczNGRFRXZ6cHZiWGVxT2JPMEQxczNLM0V3QWNTSDVlV0JoM3FmelpSSG9ZUEM3NXJoSjN6cjdS?oc=5",
             "source": "CBC뉴스",
             "provider": "google",
-            "published": "2026-12-11T23:14:13+00:00",
-            "positive": [],
+            "published": "2026-12-13T06:49:00+00:00",
+            "positive": [
+              "상승"
+            ],
             "negative": [
-              "하락",
-              "약세"
+              "급락"
             ]
           },
           {
@@ -1759,6 +1702,17 @@
             "negative": [
               "하락"
             ]
+          },
+          {
+            "title": "미국 전력기기주 하룻밤 최대 7.86% 급락…엔비디아 '데이터센터 부지·전력 난항' 경고, 10일 오른 국내 전력주는 - https://www.newscenterkorea.com/",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mSzhqUWhIZnEwOGdFQktLRUpqYXRwTEkwdWFoalNMOFdDZ2F3QzBkVy1jM2ZWU2xWT1ZGS21aVGh4U1RvdXIxTzdyckVQVExabFNuX0NVallpNk5hZXozMkJVTW5GTWhfX0dfTXRycnlWQQ?oc=5",
+            "source": "https://www.newscenterkorea.com/",
+            "provider": "google",
+            "published": "2026-12-11T00:13:58+00:00",
+            "positive": [],
+            "negative": [
+              "급락"
+            ]
           }
         ],
         "error": null
@@ -1766,39 +1720,53 @@
       {
         "sector": "방산",
         "total": 11,
-        "hits": 0,
+        "hits": 2,
         "positive_total": 0,
-        "negative_total": 0,
+        "negative_total": 2,
         "score": null,
         "zone": null,
         "label": "표본 부족",
         "positive_counts": {},
-        "negative_counts": {},
+        "negative_counts": {
+          "급락": 1,
+          "하방": 1
+        },
         "positive": [],
-        "negative": [],
+        "negative": [
+          {
+            "title": "[증시 프리즘] 연말 배당주·수주 기반 방산·조선주, 급락장 속 하방 방어력 과시 - 더페어",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xdHozbVl4UjY5aEctVXZpM3B6cHZKMjZYNm9QSFZINTRVdFpzbUlMQWtUUTJ3YTU4MVBTeUlrdkhsMkpPbmlTeWN3R2lETlAwck16UHNjTTN2OEdLcWw3N0FYTGhuVVM2TWRRS2xsSkNfV3pr0gF0QVVfeXFMTXF0ejNtWXhSNjloRy1VdmkzcHpwdkoyNlg2b1BIVkg1NFV0WnNtSUxBa1RRMndhNTgxUFN5SWt2SGwySk9uaVN5Y3dHaUROUDByTXpQc2NNM3Y4R0txbDc3QVhMaG5VUzZNZFFLbGxKQ19Xems?oc=5",
+            "source": "더페어",
+            "provider": "google",
+            "published": "2026-12-12T15:20:01+00:00",
+            "positive": [],
+            "negative": [
+              "급락",
+              "하방"
+            ]
+          }
+        ],
         "error": null
       },
       {
         "sector": "증권",
-        "total": 39,
-        "hits": 13,
-        "positive_total": 9,
-        "negative_total": 4,
-        "score": 69.2,
-        "zone": "greed",
-        "label": "탐욕",
+        "total": 35,
+        "hits": 9,
+        "positive_total": 7,
+        "negative_total": 2,
+        "score": null,
+        "zone": null,
+        "label": "표본 부족",
         "positive_counts": {
           "목표주가 상향": 3,
           "급등": 1,
           "호실적": 1,
           "반등": 1,
-          "상승": 1,
-          "흑자": 1,
           "기대감": 1
         },
         "negative_counts": {
-          "하락": 2,
-          "목표가 하향": 2
+          "하락": 1,
+          "목표가 하향": 1
         },
         "positive": [
           {
@@ -1836,7 +1804,7 @@
           },
           {
             "title": "하나증권 “달바글로벌, 정교한 확장 전략과 수익성 관리 의지”…목표주가 상향 - 에너지경제신문",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyNHJWWkN0V1gwT3lFZGRzQ0NkRGQ0OXFwQ29sX19HTDFXbTIwRkgxTVEwRU9zQWNlWklnMGhLRnpVaTVjSDBOVWFwU1IxTktBV0JTekVsSkxfSUk?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UNm0wX0pMZmlOYzJ2Mmd0WUxPZTMtZlJJQ2FWZ1lRZ2FaOUhzSW5ZSTIxdHdZR3RXOTZqUlZBR1ppeEVycTVpbUJGRkY2TEpYM2h5WVQ3RlppWW5XVWd0Yll0Zw?oc=5",
             "source": "에너지경제신문",
             "provider": "google",
             "published": "2026-12-11T00:24:38+00:00",
@@ -1877,28 +1845,6 @@
               "반등"
             ],
             "negative": []
-          },
-          {
-            "title": "키움증권 주가 6,500원 상승 후 장마감 - 아시아뉴스통신",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcG1fMm1xc2Y3QXhKVUY1V21DdHlWRkhNbW1Icktocy12cEc3cG9SblI5akxJa1hqT3c2R2FmeVN2bERvd2ZCU1JMb2J3RDVmV1daU0JjWFBoaFUt?oc=5",
-            "source": "아시아뉴스통신",
-            "provider": "google",
-            "published": "2026-12-10T06:49:24+00:00",
-            "positive": [
-              "상승"
-            ],
-            "negative": []
-          },
-          {
-            "title": "iM증권, 레인보우로보틱스 목표가 68만원으로 상향…4분기 흑자 전망 - 브릿지경제",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IZHFuWE5ESlY4c1BWWmxJbjBSS3FpODE4MVhyLTV6Y3J5ZFJ6R0dHdk94UHFpR1JSZGZLSS1qWjgwdG81MGMzQ3JGeVhoUS1KQmtpS29NaE4xUQ?oc=5",
-            "source": "브릿지경제",
-            "provider": "google",
-            "published": "2026-12-10T02:58:00+00:00",
-            "positive": [
-              "흑자"
-            ],
-            "negative": []
           }
         ],
         "negative": [
@@ -1911,28 +1857,6 @@
             "positive": [],
             "negative": [
               "하락"
-            ]
-          },
-          {
-            "title": "한미반도체 주가 6.81% 하락…LS증권, HBM 넘어 두 번째 성장동력 주목? - CBC뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51anNNU25kdmxTNGNydHE4QVNBQmQ4ODA0SHJqclZuNV9HV3VpMEtwYjJQVFJrMUhVWk1rYURKeTdIcEc4RkhCSG1yclBzN0VYdmRNRllHZGw2eVhSeVVNV2xNU1ZrLWEx?oc=5",
-            "source": "CBC뉴스",
-            "provider": "google",
-            "published": "2026-12-11T05:40:36+00:00",
-            "positive": [],
-            "negative": [
-              "하락"
-            ]
-          },
-          {
-            "title": "\"한국금융지주 목표가 하향…중장기 성장 기반은 견조\" -현대차증권 - 비즈트리뷴",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pdUxpYlQ5dnJYdlFfNTJnUU94bUFKb3JXV3FzMVFJQTIzMmRwNkVYQVNXU3dqa0xRNDZNRHNaZUtqc0VfZWFTSHhxRDZIS0FMVDBXUmlYVXhQQUJLS2hLdTlhelM3d3VZb3AzMy1aU3k?oc=5",
-            "source": "비즈트리뷴",
-            "provider": "google",
-            "published": "2026-12-11T02:37:02+00:00",
-            "positive": [],
-            "negative": [
-              "목표가 하향"
             ]
           },
           {
@@ -1951,36 +1875,22 @@
       },
       {
         "sector": "우주",
-        "total": 9,
-        "hits": 1,
-        "positive_total": 1,
+        "total": 8,
+        "hits": 0,
+        "positive_total": 0,
         "negative_total": 0,
         "score": null,
         "zone": null,
         "label": "표본 부족",
-        "positive_counts": {
-          "순매수": 1
-        },
+        "positive_counts": {},
         "negative_counts": {},
-        "positive": [
-          {
-            "title": "[장중수급포착] 알멕, 기관 5일 연속 순매수행진... 주가 +5.60% - 뉴스핌",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13QVVkU1FrSFd2YTNSbEJqLXEyM1M3aG9hQ29iczFDblFyRFppWFFyWXlicy1vN1NIT2dSeU5PMWpfUWFmVExvTVJfaFkyUm5xeUUxRzVGbTRpNDRQ?oc=5",
-            "source": "뉴스핌",
-            "provider": "google",
-            "published": "2026-12-10T02:30:00+00:00",
-            "positive": [
-              "순매수"
-            ],
-            "negative": []
-          }
-        ],
+        "positive": [],
         "negative": [],
         "error": null
       },
       {
         "sector": "식품",
-        "total": 4,
+        "total": 3,
         "hits": 0,
         "positive_total": 0,
         "negative_total": 0,
@@ -1995,7 +1905,7 @@
       },
       {
         "sector": "화장품",
-        "total": 18,
+        "total": 15,
         "hits": 4,
         "positive_total": 2,
         "negative_total": 2,
@@ -2052,7 +1962,7 @@
       },
       {
         "sector": "기계",
-        "total": 5,
+        "total": 6,
         "hits": 2,
         "positive_total": 0,
         "negative_total": 2,
@@ -2083,7 +1993,7 @@
       },
       {
         "sector": "IP",
-        "total": 6,
+        "total": 5,
         "hits": 1,
         "positive_total": 1,
         "negative_total": 0,
@@ -2123,76 +2033,104 @@
       ],
       "current_level": 5064.32,
       "lookback_days": 3,
-      "score": 45.0,
-      "zone": "neutral",
-      "label_text": "중립",
-      "total_posts": 138,
-      "greed_total": 12,
-      "fear_total": 16,
-      "hits": 28,
+      "score": null,
+      "zone": null,
+      "label_text": "표본 부족",
+      "total_posts": 133,
+      "greed_total": 7,
+      "fear_total": 12,
+      "hits": 19,
       "greed_counts": {
-        "반등": 7,
-        "상승": 3,
-        "풀매수": 1,
-        "익절": 1
+        "상승": 4,
+        "반등": 3
       },
       "fear_counts": {
-        "하락": 4,
-        "고점": 3,
         "반토막": 2,
+        "고점": 2,
+        "하락": 2,
         "폭락": 2,
         "급락": 2,
         "손절": 1,
-        "망했다": 1,
-        "붕괴": 1
+        "망했다": 1
       },
-      "hot_posts": 9,
+      "hot_posts": 11,
       "dropped_posts": 5,
       "news": {
         "total": 100,
-        "hits": 104,
-        "positive_total": 26,
-        "negative_total": 78,
-        "score": 25.0,
-        "zone": "fear",
-        "label": "공포",
+        "hits": 83,
+        "positive_total": 15,
+        "negative_total": 68,
+        "score": 18.1,
+        "zone": "extreme_fear",
+        "label": "극단적 공포",
         "positive_counts": {
-          "반등": 11,
-          "상승": 7,
-          "강세": 4,
+          "반등": 9,
           "순매수": 2,
-          "훈풍": 1,
+          "강세": 2,
+          "랠리": 1,
           "기대감": 1
         },
         "negative_counts": {
-          "급락": 47,
-          "하락": 9,
-          "우려": 8,
-          "폭락": 7,
+          "급락": 42,
+          "하락": 8,
+          "우려": 7,
+          "폭락": 5,
           "쇼크": 2,
           "약세": 2,
           "악재": 1,
-          "위축": 1,
-          "순매도": 1
+          "위축": 1
         },
         "positive": [
           {
-            "title": "美기술주 반등…코스피 저가매수 유입되나 - 중소기업신문",
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsNjg1RXktRWVDYjk4MTMxYjFaRjk2OXc5T2VCdUFJTlE5ZVA5cXFhY2RXY1RzQ0JyUnVxWjAzenNBcngtZHoxLUtUQTU2NXllVnRVaVVUbUtGN3JnMXJLYzFHaTVqSFNMWklJTg?oc=5",
-            "source": "중소기업신문",
+            "title": "[이번주 증시] 5000선까지 밀린 코스피…오라클·마이크론이 반등 가른다 - 뉴시안",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uY2xjaGNsZGFLVTlwY0dsUnRaQW1OSk5GZnZrYXd0N1pJT0FBbHU5THJYUy1nV2ZqdFprQ0ZLYVNibkZGS1lhOVVRR3hwX3ZjNGFVUDlSTGNiTGIxeGF6cndhTXRRTUdNZlZhZg?oc=5",
+            "source": "뉴시안",
             "provider": "google",
-            "published": "2026-12-13T01:30:07+00:00",
+            "published": "2026-12-13T08:09:55+00:00",
             "positive": [
               "반등"
             ],
             "negative": []
           },
           {
+            "title": "美 반도체주 반등에 코스피 회복 기대···오라클·마이크론 실적 분수령 - 시사저널e",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uRFdGXzU1T3l4ODlUdFVmM3VDRDlXVkZrSGRnMW15cnpyTFdXS3FMNWdQT1paTkxuMDJJeUtYRU1ZcU43LTlVclFXMFZ1RmJ4VEVmMU0zTWMwUHVKSUE2NzJfVmVPUkpwdXY1NUVfUlhhRFl1eFHSAXZBVV95cUxNbkRXRl81NU95eDg5VHRVZjN1Q0Q5V1ZGa0hkZzFteXJ6ckxXV0txTDVnUE9aWk5MbjAySXlLWEVNWXFONy05VXJRVzBWdUZieFRFZjFNM01jMFB1SklBNjcyX1ZlT1JKcHV2NTVFX1JYYURZdXhR?oc=5",
+            "source": "시사저널e",
+            "provider": "google",
+            "published": "2026-12-13T07:52:18+00:00",
+            "positive": [
+              "반등"
+            ],
+            "negative": []
+          },
+          {
+            "title": "외인 5.7조 팔아치울 때 개미만 2조 줍줍…5000선 코스피, 반등할까 - 머니투데이",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zckRXSDJfdVhDc3E3ZUE0dXkyZ2dBX3lHYm5ZZWJIbDlpYXRoZHZEeVkwdkE5V3RzQUEyR3FKYmhraDVwbkpDRWMxUHVFU2lub2pMSW5DVmgtb2tLaUVqT0VIbS00eEJo0gFuQVVfeXFMTXRKT1F3N21vbW5yUFU0N1dXTExSdVdGaUNoUXV1UjMtSWl3NVptVHotNVE4TnJEZktod20yZ1VyaXJsS2Zfc1lKdmFHSFZLbmFBbFpGaElDdEVZUHNza05MTkpzNVg1T3VBM1pHMnc?oc=5",
+            "source": "머니투데이",
+            "provider": "google",
+            "published": "2026-12-13T07:47:07+00:00",
+            "positive": [
+              "반등"
+            ],
+            "negative": []
+          },
+          {
+            "title": "산타는 해를 넘겨 왔다···코스피 ‘산타 랠리’는 연초에? - 경향신문",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90amZNX1kxTnVRN3NobzlWcm4yc2MxTm54dXRPMXJLZWtTQjlYNzQ1UWRXX0ZyZ1RVQlBTQzZFdkZ1NUlyM2NkZFZMa2dyV1hCalF2czNMTUhiQQ?oc=5",
+            "source": "경향신문",
+            "provider": "google",
+            "published": "2026-12-13T04:34:00+00:00",
+            "positive": [
+              "랠리"
+            ],
+            "negative": []
+          },
+          {
             "title": "[주간증시전망] 코스피 5000선 위협…美 기술주 반등에 회복 기대 - 산경투데이",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jODBVUG0waGR6X3pRY3kxcEg1cFc4NlRMbG56eFUzSy1BUHRXbDlnbDJJdjJ4MDhpX0wyOEVNYTZvZzlnWjEtbjNzNWx0TlVET2xWcHBYaVBPeVI4dGtjQmtITEgxb0V2bTVQb0xIUWXSAXRBVV95cUxNOGY0QWNJVXppYUg0Y21FdWpNZTJHQVI2VWNueXMzQktPMG95MDU2dElFWFJjRUs5Qk9Id09lUFJlQWNLMk5hZ05JSWg2a0RRZ3lqN0I4REhIczhqMHdhcFJubGRNRUliMmpDUmp5Tzdiak9GZA?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04ZjRBY0lVemlhSDRjbUV1ak1lMkdBUjZVY255czNCS08wb3kwNTZ0SUVYUmNFSzlCT0h3T2VQUmVBY0syTmFnTklJaDZrRFFneWo3QjhESEhzOGowd2FwUm5sZE1FSWIyakNSanlPN2JqT0Zk0gF0QVVfeXFMTThmNEFjSVV6aWFINGNtRXVqTWUyR0FSNlVjbnlzM0JLTzBveTA1NnRJRVhSY0VLOUJPSHdPZVBSZUFjSzJOYWdOSUloNmtEUWd5ajdCOERISHM4ajB3YXBSbmxkTUVJYjJqQ1JqeU83YmpPRmQ?oc=5",
             "source": "산경투데이",
             "provider": "google",
-            "published": "2026-12-13T01:11:57+00:00",
+            "published": "2026-12-13T01:18:31+00:00",
             "positive": [
               "반등"
             ],
@@ -2210,11 +2148,11 @@
             "negative": []
           },
           {
-            "title": "[이번주 증시] 반등 시도할 듯...마이크론 실적 주목해야 - 오피니언뉴스",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DOUFBWFB4UkZEMEFLTlFxdWNfWmU0S3l5U3k5QnBkNFhFTmowNURUUzJmWC1UdlJWa0ttYXd1VWJ6LXJlbDZDc1NfZkd2NFJtTFB0YzFubVEwSnF1dDlpeEdZTHU0eWZ3bXpGQk50eE41UQ?oc=5",
-            "source": "오피니언뉴스",
+            "title": "[마켓 뷰] 5000선 턱걸이한 코스피, 반등의 실마리 찾나…AI 공포 진정에 저가매수 기대 - https://www.moneystorm.kr/",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43RlozTTJJM3dPdEJRdi01clpxb2JsekQxd0N5NWRJaWxBOC1rWDlXeEM2TW9rM0o4b2VCQmI3WDl1OUc5aGFyWXpOcWZiZ3FZazBrTWFzZ2tsQlRmZGVSOER0NjN0Nl94clE?oc=5",
+            "source": "https://www.moneystorm.kr/",
             "provider": "google",
-            "published": "2026-12-13T00:00:00+00:00",
+            "published": "2026-12-12T21:19:31+00:00",
             "positive": [
               "반등"
             ],
@@ -2243,52 +2181,29 @@
             "negative": []
           },
           {
-            "title": "또다시 '5천피' 턱걸이…美기술주 반등에 저가매수 유입되나 - 매일경제 마켓",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54TzVaS0hWWGE4dnItNlkyNDVoVG1ITDJ2am1Rek5zOWJtOHh2ZHdPWGxfZEJyU0IxUHgtNVR2ZFhuWW1rREtjOTc1RzkyLTcxbFE?oc=5",
-            "source": "매일경제 마켓",
+            "title": "또다시 '5천피' 턱걸이…美기술주 반등에 저가매수 유입되나 - 연합뉴스",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aY2VhajVXQmU5U0lZTFhyMjk5RGJxXzRmTHZySFpmaXc0MTJxeXhpNWsySFJFZzBWUEl4WXZ6YU9VZWQtNHRDZzFPWFlyUjQ5c1Z2WFFseGdWWEXSAWBBVV95cUxObzB4N1Z0YjFMUGhXNmhOWUp0eTVNaURrT1VEWTRGN3puYXZGUGQ2alJtYzZqbHRmUXNyQ1lPT1cxMGFydzFUWG5lZTB3aWRYdnROck9tdm9IcVRwNzlIZ00?oc=5",
+            "source": "연합뉴스",
             "provider": "google",
             "published": "2026-12-12T21:00:02+00:00",
             "positive": [
               "반등"
             ],
             "negative": []
-          },
-          {
-            "title": "2주 연속 ‘검은 금요일’…코스피 반등 열쇠는 - JTBC",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14MFItblhUTWZyVmtNVFV5cFhfMnhxa0JUejVtblQ0ZHp3YmhMUDhhTnR6MUdCVjg0YkJTZTV1d0tYUlFPWVJ5LTBsT0k5TXdvTEE?oc=5",
-            "source": "JTBC",
-            "provider": "google",
-            "published": "2026-12-12T11:27:12+00:00",
-            "positive": [
-              "반등"
-            ],
-            "negative": []
-          },
-          {
-            "title": "2주 연속 ‘검은 금요일’…코스피 반등 열쇠는 - JTBC",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xX1h0cEZPcnFhOEU3RHVENW1mS0c0TkFYZmVaa2UxSFdFYmQzd0FmdTVuZk5fMHFGYkxCTjZMX1AzZVRpNjlCR2lpRmlfNk5ha2lyTQ?oc=5",
-            "source": "JTBC",
-            "provider": "google",
-            "published": "2026-12-12T11:07:00+00:00",
-            "positive": [
-              "반등"
-            ],
-            "negative": []
-          },
-          {
-            "title": "[특징주] 지수 급락에도…AI·로봇주, CES 기대감에 강세 마감(종합) - 매일경제 마켓",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Pb2k0d04wTHpmc2ZxbkQwRnN3NFRXcHdsdFhkQ0dMLVpscXRyQWFxQmZoNmlFbktfeGJPLVVlMUM3V1VoZzVtY1hiMWNjT1BSQ0E?oc=5",
-            "source": "매일경제 마켓",
-            "provider": "google",
-            "published": "2026-12-11T07:10:15+00:00",
-            "positive": [
-              "강세",
-              "기대감"
-            ],
-            "negative": []
           }
         ],
         "negative": [
+          {
+            "title": "코스피, 미국발 '삭풍'에 매도 사이드카 발동...삼전닉스 4∼6%대 하락 - 경북신문",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WTENnQmlYLVdjVUhzZEEteGhCRWtOSy1lb0h1MUJkbDE3RmFaMWdyWjBCcHI3X2ZHbmxzMUNxSExLZVRXUUl3UlhSQWJQWTZRWnEwUGJMVTU?oc=5",
+            "source": "경북신문",
+            "provider": "google",
+            "published": "2026-12-13T06:06:35+00:00",
+            "positive": [],
+            "negative": [
+              "하락"
+            ]
+          },
           {
             "title": "하루 걸러 오르내린 코스피…개미, 급락일에만 2조 넘게 샀다 - 서울경제TV",
             "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yXzdabV80X2x3OFNTak44YzlNRkpnYklic3dzVUFIcERUNTlRQnVIRmF1WHRVTjFrTzdTSzYzQ2tOeEFQVXo4TUZpUDE2WllScENNUTBnb291RlNScXhoWUxaT08?oc=5",
@@ -2298,29 +2213,6 @@
             "positive": [],
             "negative": [
               "급락"
-            ]
-          },
-          {
-            "title": "[위클리 재테크 레터] 금리 올린 연준에 AI 자금난까지…코스피 급락·서울 집값은 2주째 하락 - https://www.theconnectmoney.com/",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1LTdSVXRUZWk5Tl8xUWZ4dzAwY2ZIWTQ1N3VpODExR1JVNk92bG5Cd2tvQVNwUHhnbEN5S3Q0MTdYRjNzNUFqZmQ2UXBTcXRWeFJPT0phNmxRQktBRDdCVA?oc=5",
-            "source": "https://www.theconnectmoney.com/",
-            "provider": "google",
-            "published": "2026-12-12T21:50:00+00:00",
-            "positive": [],
-            "negative": [
-              "하락",
-              "급락"
-            ]
-          },
-          {
-            "title": "코스피, 미국발 '삭풍'에 매도 사이드카 발동...삼전닉스 4∼6%대 하락 - 경북신문",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WTENnQmlYLVdjVUhzZEEteGhCRWtOSy1lb0h1MUJkbDE3RmFaMWdyWjBCcHI3X2ZHbmxzMUNxSExLZVRXUUl3UlhSQWJQWTZRWnEwUGJMVTU?oc=5",
-            "source": "경북신문",
-            "provider": "google",
-            "published": "2026-12-12T07:48:47+00:00",
-            "positive": [],
-            "negative": [
-              "하락"
             ]
           },
           {
@@ -2374,7 +2266,7 @@
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeHhBM056Qmo4LU9tZE84M3pDaVMxS3RVV05lamtpWGFNZlozVEZ3bFlQdTZaZ3N4YzBSUnYyRy1pNFhUaEJEeEJucmQ4V2F3ZHRnSmdoV0pCM202R1R6WVV1Um54ZkNTRVlWdWhuYjhkMUpBOWNsb25aaVlPLS05NTB1dkdya1ZxWk44?oc=5",
             "source": "조선일보",
             "provider": "google",
-            "published": "2026-12-11T15:48:48+00:00",
+            "published": "2026-12-11T15:44:00+00:00",
             "positive": [],
             "negative": [
               "급락"
@@ -2401,6 +2293,18 @@
             "negative": [
               "폭락"
             ]
+          },
+          {
+            "title": "코스피, AI 설비투자 둔화 우려에 5%대 급락 5060선 마감 - 한국증권신문",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HeFJsSjZYU2pVY2ZNN1RXdFBqUVFtSkRDQTVhNERmN1RJWUF5ZkkwakRqeWxuQnJtNTF5UDVnWklQN1kzckc2cjZNZVVGemRTZmlLUlVxUlBYak9uZ3BNT2Z2VjlST3B2NnBZ?oc=5",
+            "source": "한국증권신문",
+            "provider": "google",
+            "published": "2026-12-11T10:08:27+00:00",
+            "positive": [],
+            "negative": [
+              "급락",
+              "우려"
+            ]
           }
         ],
         "error": null
@@ -2414,45 +2318,21 @@
             "상승"
           ],
           "fear": [],
-          "views": 1500,
+          "views": 1556,
           "votes": 2,
           "comments": 9
         },
         {
-          "title": "코스피 폭락장이지만 주말엔 !!",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4085809&s_type=search_subject&s_keyword=%EC%BD%94%EC%8A%A4%ED%94%BC&page=4",
+          "title": "실시간 코스피대폭락ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4090723&s_type=search_subject&s_keyword=%EC%BD%94%EC%8A%A4%ED%94%BC&page=1",
           "source": "dc_krstock",
           "greed": [],
           "fear": [
             "폭락"
           ],
-          "views": 140,
+          "views": 549,
           "votes": 0,
-          "comments": 5
-        },
-        {
-          "title": "어흐어흐 코스피 반등",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4086794&s_type=search_subject&s_keyword=%EC%BD%94%EC%8A%A4%ED%94%BC&page=3",
-          "source": "dc_krstock",
-          "greed": [
-            "반등"
-          ],
-          "fear": [],
-          "views": 532,
-          "votes": 4,
-          "comments": 5
-        },
-        {
-          "title": "코스피 난 반등 보다는 계단식 하락 봄",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18798546&s_type=search_subject&s_keyword=%EC%BD%94%EC%8A%A4%ED%94%BC&page=2",
-          "source": "dc_stockus",
-          "greed": [],
-          "fear": [
-            "하락"
-          ],
-          "views": 133,
-          "votes": 0,
-          "comments": 5
+          "comments": 17
         },
         {
           "title": "[내일 시초가 예상]코스피+2.5% / 하닉 +4% / 삼전 +3.3% / 외 다수 종목 갭상승 예상",
@@ -2462,7 +2342,7 @@
             "상승"
           ],
           "fear": [],
-          "views": 2316,
+          "views": 2320,
           "votes": 1,
           "comments": 6
         },
@@ -2479,6 +2359,32 @@
           "comments": 2
         },
         {
+          "title": "와 죽는 줄 알앗다 월요일 코스피 11퍼 상승장",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4090608&s_type=search_subject&s_keyword=%EC%BD%94%EC%8A%A4%ED%94%BC&page=1",
+          "source": "dc_krstock",
+          "greed": [
+            "상승"
+          ],
+          "fear": [],
+          "views": 382,
+          "votes": 2,
+          "comments": 3
+        },
+        {
+          "title": "고점 대비 반토막 난 삼전닉스,코스피시총 비중 44.6%로 하락",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&page=1&divpage=1&search_type=sub_memo&keyword=%C4%DA%BD%BA%C7%C7&no=467534",
+          "source": "ppomppu",
+          "greed": [],
+          "fear": [
+            "반토막",
+            "고점",
+            "하락"
+          ],
+          "views": 778,
+          "votes": null,
+          "comments": 1
+        },
+        {
           "title": "외인코스피반등때 산거 다 팔았네요..",
           "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&page=2&divpage=1&search_type=sub_memo&keyword=%C4%DA%BD%BA%C7%C7&no=467131",
           "source": "ppomppu",
@@ -2486,33 +2392,9 @@
             "반등"
           ],
           "fear": [],
-          "views": 1064,
+          "views": 1068,
           "votes": null,
           "comments": 5
-        },
-        {
-          "title": "아니 이럴거면 낮에 코스피 왜 폭락시킨거여?????",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4086928&s_type=search_subject&s_keyword=%EC%BD%94%EC%8A%A4%ED%94%BC&page=3",
-          "source": "dc_krstock",
-          "greed": [],
-          "fear": [
-            "폭락"
-          ],
-          "views": 126,
-          "votes": 1,
-          "comments": null
-        },
-        {
-          "title": "코스피 근데 이번 반등 심상치않다니까",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18798504&s_type=search_subject&s_keyword=%EC%BD%94%EC%8A%A4%ED%94%BC&page=2",
-          "source": "dc_stockus",
-          "greed": [
-            "반등"
-          ],
-          "fear": [],
-          "views": 88,
-          "votes": 2,
-          "comments": 1
         },
         {
           "title": "나선 급락 따라코스피급락?",
@@ -2539,41 +2421,14 @@
           "comments": 4
         },
         {
-          "title": "고점 대비 반토막 난 삼전닉스,코스피시총 비중 44.6%로 하락",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&page=1&divpage=1&search_type=sub_memo&keyword=%C4%DA%BD%BA%C7%C7&no=467534",
-          "source": "ppomppu",
-          "greed": [],
-          "fear": [
-            "반토막",
-            "고점",
-            "하락"
-          ],
-          "views": 512,
-          "votes": null,
-          "comments": 1
-        },
-        {
-          "title": "이번에 코스피 인버스 풀매수갈김",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4085895&s_type=search_subject&s_keyword=%EC%BD%94%EC%8A%A4%ED%94%BC&page=4",
-          "source": "dc_krstock",
-          "greed": [
-            "풀매수"
-          ],
-          "fear": [],
-          "views": 146,
-          "votes": 1,
-          "comments": 2
-        },
-        {
-          "title": "코스피 하락의 끝 은 3천 붕괴",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4085813&s_type=search_subject&s_keyword=%EC%BD%94%EC%8A%A4%ED%94%BC&page=4",
+          "title": "12월 11일 코스피 5.36% 폭락 이유와 다음 주 꼭 확인해야 할 3가지 일정",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4089763&s_type=search_subject&s_keyword=%EC%BD%94%EC%8A%A4%ED%94%BC&page=2",
           "source": "dc_krstock",
           "greed": [],
           "fear": [
-            "하락",
-            "붕괴"
+            "폭락"
           ],
-          "views": 90,
+          "views": 220,
           "votes": 0,
           "comments": 1
         },
@@ -2609,7 +2464,7 @@
             "상승"
           ],
           "fear": [],
-          "views": 642,
+          "views": 646,
           "votes": null,
           "comments": null
         },
@@ -2626,63 +2481,39 @@
           "comments": null
         },
         {
-          "title": "코스피 다 익절했다",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4086499&s_type=search_subject&s_keyword=%EC%BD%94%EC%8A%A4%ED%94%BC&page=4",
-          "source": "dc_krstock",
-          "greed": [
-            "익절"
-          ],
-          "fear": [],
-          "views": 70,
-          "votes": 0,
-          "comments": null
-        },
-        {
           "title": "코스피 저점에서 두배 오른거다 고점에서 반토막이 아니고",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4089666&s_type=search_subject&s_keyword=%EC%BD%94%EC%8A%A4%ED%94%BC&page=1",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4089666&s_type=search_subject&s_keyword=%EC%BD%94%EC%8A%A4%ED%94%BC&page=3",
           "source": "dc_krstock",
           "greed": [],
           "fear": [
             "반토막",
             "고점"
           ],
-          "views": 71,
+          "views": 81,
           "votes": 0,
           "comments": null
         },
         {
           "title": "근데 진짜로 코스피하다 망했다고 다큐나오네",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4089045&s_type=search_subject&s_keyword=%EC%BD%94%EC%8A%A4%ED%94%BC&page=1",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4089045&s_type=search_subject&s_keyword=%EC%BD%94%EC%8A%A4%ED%94%BC&page=3",
           "source": "dc_krstock",
           "greed": [],
           "fear": [
             "망했다"
           ],
-          "views": 92,
+          "views": 93,
           "votes": 0,
           "comments": null
         },
         {
           "title": "개인적으로 코스피 전고점은 2040년에야 올거같음",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4088243&s_type=search_subject&s_keyword=%EC%BD%94%EC%8A%A4%ED%94%BC&page=2",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4088243&s_type=search_subject&s_keyword=%EC%BD%94%EC%8A%A4%ED%94%BC&page=4",
           "source": "dc_krstock",
           "greed": [],
           "fear": [
             "고점"
           ],
-          "views": 76,
-          "votes": 0,
-          "comments": null
-        },
-        {
-          "title": "주작기 돌리는 놈도 코스피에 물렸노",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4086631&s_type=search_subject&s_keyword=%EC%BD%94%EC%8A%A4%ED%94%BC&page=3",
-          "source": "dc_krstock",
-          "greed": [],
-          "fear": [
-            "물렸"
-          ],
-          "views": 55,
+          "views": 77,
           "votes": 0,
           "comments": null
         }
@@ -2702,7 +2533,7 @@
         },
         {
           "key": "dc_stockus",
-          "count": 29,
+          "count": 24,
           "error": null,
           "unsupported": false
         },
@@ -3046,31 +2877,30 @@
         "나락": 1,
         "하락": 1
       },
-      "hot_posts": 4,
+      "hot_posts": 5,
       "dropped_posts": 5,
       "news": {
-        "total": 97,
-        "hits": 107,
-        "positive_total": 37,
-        "negative_total": 70,
-        "score": 34.6,
-        "zone": "fear",
-        "label": "공포",
+        "total": 86,
+        "hits": 99,
+        "positive_total": 14,
+        "negative_total": 85,
+        "score": 14.1,
+        "zone": "extreme_fear",
+        "label": "극단적 공포",
         "positive_counts": {
-          "상승": 18,
           "급등": 6,
-          "강세": 4,
-          "훈풍": 3,
-          "순매수": 3,
+          "상승": 3,
+          "강세": 1,
           "기대감": 1,
+          "순매수": 1,
           "수혜": 1,
-          "반등": 1
+          "훈풍": 1
         },
         "negative_counts": {
-          "급락": 45,
-          "하락": 11,
-          "우려": 7,
-          "폭락": 3,
+          "급락": 54,
+          "하락": 12,
+          "우려": 11,
+          "폭락": 4,
           "약세": 3,
           "쇼크": 1
         },
@@ -3176,20 +3006,20 @@
               "상승"
             ],
             "negative": []
-          },
-          {
-            "title": "美 반도체 훈풍에 코스피 5,350선 회복…외국인은 5일째 매도 - M이코노미뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwRkpGSTQzVTNCaGxWUlZyOUV4MHFfbWR6VlVsMS04bFVYNXJMMUw3U0RYMkduQWxfaEZIUlZKRXd1SkhRRmV5WTNqazR0bmNaSWloNi1BY1BhYU5pWTRCaEVZRktwSlE?oc=5",
-            "source": "M이코노미뉴스",
-            "provider": "google",
-            "published": "2026-12-10T07:43:10+00:00",
-            "positive": [
-              "훈풍"
-            ],
-            "negative": []
           }
         ],
         "negative": [
+          {
+            "title": "폭락 하루 전 4135억 팔았다…외국인의 '기막힌 타이밍' [한경우의 돈 되는 데이터] - 한국경제",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKeDFtWi1Dbno1ZlE3QkIycmhOS2FIdWV5QmRIZWQ0NkVFNjFwV2xjdUxIZFJOb3RxWWdTLTAwdmNLYjRmdW13cmFsLVhxWHA3Nm5uMF9PXzUzQQ?oc=5",
+            "source": "한국경제",
+            "provider": "google",
+            "published": "2026-12-13T11:00:01+00:00",
+            "positive": [],
+            "negative": [
+              "폭락"
+            ]
+          },
           {
             "title": "또 검은 금요일…코스피, 매도 사이드카 이어 5%대 급락 마감 - 머니투데이",
             "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qUlZBcEtMdndOWmtKQUhjbmRSS2xRc2drMkVyQ0VLMEpiUy1DaThFR2tHd05MbVdXUjZtb3JUYjB3UjBIR1N0Zy14WDdrc2xpSV9zOFcxYlhMQlgzdnhUbXdBNFBRTFZS0gFuQVVfeXFMTUJfV2dsaHhTTHFMS19sWWNUa1AwNXdNZ1h5SWRUVDV6ZW1WU1NCU2FqY3pzNkNPNnR2S1l1b0V6SjBobUp1Nkl3MXM2aC10QnJGTFlzY3ZOVnpoVnVqTDNISy1GM2p5RHZQci1FYnc?oc=5",
@@ -3257,33 +3087,11 @@
             ]
           },
           {
-            "title": "코스피, 5%대 급락…5,000대까지 밀려 - 연합뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZY0tqeHBDVkNpdWQzdEptQUp0Y3ZTamd2Sk9SUkpuaFh6NG15bkpJaE5JUFBmdm1SaXBUSVo1cWU3NUU3ai1HWG91MXVXME9TS3hlZEl2dmxCUWvSAWBBVV95cUxNSWJhMVRRbThLWU9TazlzZ1Ixa0EwQWZQRzJMWDRaVXI1QWhMc1JSd0ZzbkRFTmVvQ1AxWlJLcDh2bEhmbGVfYUg5cEpBMkotMXpUWERYc1U4c3A2VmFzY2E?oc=5",
-            "source": "연합뉴스",
+            "title": "코스피, AI 설비투자 둔화 우려에 5%대 급락 5060선 마감 - 한국증권신문",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HeFJsSjZYU2pVY2ZNN1RXdFBqUVFtSkRDQTVhNERmN1RJWUF5ZkkwakRqeWxuQnJtNTF5UDVnWklQN1kzckc2cjZNZVVGemRTZmlLUlVxUlBYak9uZ3BNT2Z2VjlST3B2NnBZ?oc=5",
+            "source": "한국증권신문",
             "provider": "google",
-            "published": "2026-12-11T09:23:49+00:00",
-            "positive": [],
-            "negative": [
-              "급락"
-            ]
-          },
-          {
-            "title": "코스피 5% 넘게 하락...또 '검은 금요일' - BBS",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ndDJNZzhvWEItT1lycng5SlZ5TG95MXhfNXdBNmpoc180eXFid2NCLVd4MTBPempoTnkySzRKdk5KZ1pQQWpBbWtMWUs0T21rbk1WT3dEMjNuX0YwWHN6bXA4aHMwWkxZWHg0?oc=5",
-            "source": "BBS",
-            "provider": "google",
-            "published": "2026-12-11T07:19:06+00:00",
-            "positive": [],
-            "negative": [
-              "하락"
-            ]
-          },
-          {
-            "title": "긴축 우려에 AI 자금난 겹쳐…코스피 5% 급락, 5000선 위태 - 중앙일보",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1menc5SE43RElnMU05QmFjZlJKS2FPUlRwemp6eVltTmZfSFZldS1MUXBJVDVIZVlqUXZIQzZBcHI4RHlQb0prcUtDdFZvTFN3a3BwVDF3?oc=5",
-            "source": "중앙일보",
-            "provider": "google",
-            "published": "2026-12-11T07:13:08+00:00",
+            "published": "2026-12-11T10:08:27+00:00",
             "positive": [],
             "negative": [
               "급락",
@@ -3291,11 +3099,22 @@
             ]
           },
           {
-            "title": "'검은 금요일' 코스피 5.36% 급락해 5100선 '붕괴'…코스닥도 3%대↓ - 대전일보",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByUkY2OHF0emxrWlR4X3dodmxyYlVwQnBTbzBtanJPdTFaN3BmWmpqV2ViamJKbWFPWDAyNEViZnAyZ1FVODhlMERjNF9zdXM2TGcwVUlnblpiMVFTd1llVnp6RGtQMGk4T05UQWRRONIBc0FVX3lxTFBoei1KeE1URVdmSWVpeVZaRncwakxCbTV1ekhpdFBOY2ZpckdrX1hJUWFGQkd4eTJfUnlyYTlOeklEZjN0VTdkdzFwRjhVd2hla3hZY1YwQ1lMV01OdUhfOFZ6d2VfM1p5U0dCdFNwS3ZQTWM?oc=5",
-            "source": "대전일보",
+            "title": "코스피, 美 AI 투자 충격에 5.36% 급락...5000선 '위태' - 핀포인트뉴스",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4MzFTT2lXcllDTUplT0FEdEo5anJuRjQ5RGFoNW12eFQyMmUybGFMck9SeW1fUVVqRzg3Q0JtSlZQeURjMnJxTW5jVG9SQmZZYVNLTGZNTmczLVlZWHpqVHlsQUFmSDM0Si1xSkFhN3JKRHJZZkE40gF3QVVfeXFMUDgzMVNPaVdyWUNNSmVPQUR0Sjlqcm5GNDlEYWg1bXZ4VDIyZTJsYUxyT1J5bV9RVWpHODdDQm1KVlB5RGMycnFNbmNUb1JCZllhU0tMZk1OZzMtWVlYempUeWxBQWZIMzRKLXFKQWE3ckpEcllmQTg?oc=5",
+            "source": "핀포인트뉴스",
             "provider": "google",
-            "published": "2026-12-11T07:09:00+00:00",
+            "published": "2026-12-11T08:52:36+00:00",
+            "positive": [],
+            "negative": [
+              "급락"
+            ]
+          },
+          {
+            "title": "[속보] 또 ‘검은 금요일’…코스피, 5.4% 급락한 5064 마감 - 미주중앙일보",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WaXQ5TXlFVlVmVjREVUhicGlvRlJZYU1IM1c4RTM0LVhsVE1saF9nRVN6dHVneFdiZmtBWU1QazFtRTI1LWNBYTlVOXZGalp2V2NqTFFsTnFYcGVUUy0xS0VB?oc=5",
+            "source": "미주중앙일보",
+            "provider": "google",
+            "published": "2026-12-11T07:47:00+00:00",
             "positive": [],
             "negative": [
               "급락"
@@ -3339,7 +3158,13 @@
         },
         {
           "key": "dc_krstock",
-          "count": 44,
+          "count": 43,
+          "error": null,
+          "unsupported": false
+        },
+        {
+          "key": "dc_stockus",
+          "count": 1,
           "error": null,
           "unsupported": false
         },
@@ -3502,16 +3327,16 @@
       "score": null,
       "zone": null,
       "label_text": "표본 부족",
-      "total_posts": 30,
-      "greed_total": 1,
-      "fear_total": 4,
+      "total_posts": 29,
+      "greed_total": 2,
+      "fear_total": 3,
       "hits": 5,
       "greed_counts": {
+        "상승": 1,
         "신고가": 1
       },
       "fear_counts": {
         "고점": 1,
-        "하락": 1,
         "폭락": 1,
         "붕괴": 1
       },
@@ -3519,32 +3344,46 @@
       "dropped_posts": 0,
       "news": {
         "total": 100,
-        "hits": 96,
-        "positive_total": 42,
-        "negative_total": 54,
-        "score": 43.8,
+        "hits": 97,
+        "positive_total": 39,
+        "negative_total": 58,
+        "score": 40.2,
         "zone": "fear",
         "label": "공포",
         "positive_counts": {
-          "상승": 18,
-          "반등": 11,
-          "순매수": 5,
+          "상승": 17,
+          "반등": 10,
           "강세": 4,
+          "순매수": 4,
           "급등": 3,
           "훈풍": 1
         },
         "negative_counts": {
-          "급락": 21,
-          "하락": 15,
-          "우려": 8,
-          "약세": 7,
+          "급락": 22,
+          "하락": 16,
+          "우려": 9,
+          "약세": 8,
           "악재": 2,
           "쇼크": 1
         },
         "positive": [
           {
+            "title": "메타 주가 일주일 새 9.9% 급등…S&P500 하락장 뚫고 코인베이스도 강세 - 제민일보",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiWmY5V2xmZkdVM0h5YjZBd002T1ZCMVRmTHNmLUNQUm9SRW9DdDh5S1o5Y1BCamNVRUVBRE9zSUkwUjJfVzV2OHd1aE5iaHh0NEJGMG96dHdYZEpKWkQ2emNuXzg2ODA?oc=5",
+            "source": "제민일보",
+            "provider": "google",
+            "published": "2026-12-13T09:09:00+00:00",
+            "positive": [
+              "강세",
+              "급등"
+            ],
+            "negative": [
+              "하락"
+            ]
+          },
+          {
             "title": "뉴욕증시 11일 마감, 나스닥 1.09% 반등…다우는 4만 8,993.88 - 제민일보",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NdlNFbmxUU1R5N0xTS1QwWFpEN0ZJV3lsWmhjUHBJNUp4Ym5xY2IxMl8wRFB5OWdDMFF6NWRCaFFXUnlHdFVkdm9mWHEzQmJjYjdac29WTVA3QlRlak1OcmRVZUZndw?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iQjlCS2R2ZnpoRHE0aTAycUJKMjNzWGQyS250OU02WjZFVHpKTVdGTVk0UVg0UW1vLXZMVHpDWkVDVV9NUG1WM3U2TWZqSFYwaTFtU0xWdFFBUFpsZlhHYzcwOV9Sd0E?oc=5",
             "source": "제민일보",
             "provider": "google",
             "published": "2026-12-12T06:28:48+00:00",
@@ -3600,6 +3439,17 @@
             "negative": []
           },
           {
+            "title": "반도체 저가 매수에 나스닥 1%대 상승…유나이티드 10%·브로드컴 8%↑ - 조세일보",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwWE9VR1dVRUFqVkdRVW1TenUydlh1ZWxNTTE1ME4wd2s2SGJxRWt0WGFHcGI2QTZKaGtoeEg2UFRqalhIZk5rLTVDcUZhTEtqWW5qcHR3U1R2Y2dneUk0?oc=5",
+            "source": "조세일보",
+            "provider": "google",
+            "published": "2026-12-11T22:27:45+00:00",
+            "positive": [
+              "상승"
+            ],
+            "negative": []
+          },
+          {
             "title": "美 반도체주 훈풍...미국증시 나스닥 '활짝' - 초이스경제",
             "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92dEZhbTZ2RVp5Z0FITWJJdUw3cGQtRFVHcGVhaUVWbktsS1hNa29CczFhcEd3U0owMmtfTUdtMUVLdlFPVTR3QmRFOGpXMnVwZ1NrM0k1Wl9mMm83UHFoNkdseXRVTndrOWdzZGdya2zSAXNBVV95cUxQTjRoYkdEdno1UnRpVGU1RUdWbDRodmJHNlVmc05QS3JLUnJZOVUydWNMZVpQZzlUaHc3dW5Ed1ptak1tb2FpN1hBZmFacjBjLXdmM00yV1FFSVh2bnBPTkFNOG9fa000ZzhtdEVZV2ppT1pn?oc=5",
             "source": "초이스경제",
@@ -3634,34 +3484,20 @@
               "반등"
             ],
             "negative": []
-          },
-          {
-            "title": "뉴욕증시, 유가 급락·반도체주 반등에 상승…나스닥 1.32%↑ - 블루밍비트",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nVWxKV2M5cVlEbDdsWlFUN0huUkVIQUVlWTNRcVlzOTg5TjlYcmMwZXpEeXFqUFE3LTJEV0h6MTdTRURfR2dkTFlfMHhsSWVN?oc=5",
-            "source": "블루밍비트",
-            "provider": "google",
-            "published": "2026-12-11T18:38:08+00:00",
-            "positive": [
-              "상승",
-              "반등"
-            ],
-            "negative": [
-              "급락"
-            ]
-          },
-          {
-            "title": "뉴욕증시, 반도체 반발 매수에 상승 출발…나스닥 0.31%↑ - 뉴시안",
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Dd19yNHpXVkI1bE10bklya0c4cmlrcVBPNm9RbDJoNFVfRElBdmVkazNlUl8ycGc3U3pESVZkSGNvblQ4V0JVS1lOeUZoRjN3blB6RTVuWkV1Tnowdi1CUzZQeEQ0RnZ2Z2kzOQ?oc=5",
-            "source": "뉴시안",
-            "provider": "google",
-            "published": "2026-12-11T15:12:51+00:00",
-            "positive": [
-              "상승"
-            ],
-            "negative": []
           }
         ],
         "negative": [
+          {
+            "title": "S&P 500 약세장 진입? 뱅크오브아메리카 10가지 체크리스트 - BeInCrypto",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TZHc1d2lQWWVBeVFianp0elQwNVMwTVQyYzBKUjRPdWlNS2JxQkpZdTJMdHFwRjVuYXUtUFJEbF9xeThVOGFwLUszUUdyNElscmx4T01tZ0o5S2EyMWxKdGN6ZTdCcGFXWl9zUnVnQmhCZlRS?oc=5",
+            "source": "BeInCrypto",
+            "provider": "google",
+            "published": "2026-12-13T06:27:22+00:00",
+            "positive": [],
+            "negative": [
+              "약세"
+            ]
+          },
           {
             "title": "AI 쇼크 하루 만에 숨 돌린 뉴욕증시…나스닥 1.09%↑·다우 0.31%↓ 혼조 마감 - https://www.theconnectmoney.com/",
             "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uREVRdVZjb2xhRmRpQUhkOXRpTGJWUXpzWmFTRzlubzc3dkRBcmtlNC1hZFhGTk1iT1RDOUZ4NDNYbkcyZVR2M1BteGI1M1FEdy1SWHlCeFRnSEJjT3dQeA?oc=5",
@@ -3765,33 +3601,22 @@
             "negative": [
               "하락"
             ]
-          },
-          {
-            "title": "S&P500 7,000선 시험대…나스닥 선물 추가 하락에 미국 셧다운 시한까지 - CBC뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCeklybEZ3MU9PdWFwMngzTzBxX3Q4QnJRVm5fcXlBRzY2MF9VdFl4WlBLYWcyMEZ3OEE5SU9MUG51LTh0THp4ZlJodFMydUpUV0J2cTQzYUJSMHFJSUQzQl9zelJYZ0Uy?oc=5",
-            "source": "CBC뉴스",
-            "provider": "google",
-            "published": "2026-12-11T05:31:37+00:00",
-            "positive": [],
-            "negative": [
-              "하락"
-            ]
           }
         ],
         "error": null
       },
       "evidence": [
         {
-          "title": "에센피500, 유럽지수 신고가 또는 임박..",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&page=2&divpage=1&search_type=sub_memo&keyword=%BF%A1%BC%BE%C7%C7&no=422610",
+          "title": "엔베디아, QQQ,SPYM 이런 건 3% 상승 하네요?",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&page=4&divpage=1&search_type=sub_memo&keyword=SPY&no=345906",
           "source": "ppomppu",
           "greed": [
-            "신고가"
+            "상승"
           ],
           "fear": [],
-          "views": 944,
-          "votes": null,
-          "comments": null
+          "views": 1566,
+          "votes": 1,
+          "comments": 2
         },
         {
           "title": "에센피는 고점대비 2%도 안빠졌네요",
@@ -3806,16 +3631,16 @@
           "comments": 5
         },
         {
-          "title": "속보) S&P 500 선물 3% 하락",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4080929&s_type=search_subject&s_keyword=S%26P&page=1",
-          "source": "dc_krstock",
-          "greed": [],
-          "fear": [
-            "하락"
+          "title": "에센피500, 유럽지수 신고가 또는 임박..",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&page=2&divpage=1&search_type=sub_memo&keyword=%BF%A1%BC%BE%C7%C7&no=422610",
+          "source": "ppomppu",
+          "greed": [
+            "신고가"
           ],
-          "views": 380,
-          "votes": 0,
-          "comments": 3
+          "fear": [],
+          "views": 944,
+          "votes": null,
+          "comments": null
         },
         {
           "title": "다우에센피도 나스대만큼 빠지면 버블붕괴 확정임.",
@@ -3851,13 +3676,13 @@
         },
         {
           "key": "dc_krstock",
-          "count": 3,
+          "count": 2,
           "error": null,
           "unsupported": false
         },
         {
           "key": "dc_stockus",
-          "count": 3,
+          "count": 2,
           "error": null,
           "unsupported": false
         },
@@ -3875,7 +3700,7 @@
         },
         {
           "key": "ppomppu",
-          "count": 24,
+          "count": 25,
           "error": null,
           "unsupported": false
         }
@@ -3968,42 +3793,42 @@
       ],
       "current_level": 23587.9609375,
       "lookback_days": 7,
-      "score": 38.9,
+      "score": 44.4,
       "zone": "fear",
       "label_text": "공포",
-      "total_posts": 187,
-      "greed_total": 15,
-      "fear_total": 27,
+      "total_posts": 188,
+      "greed_total": 18,
+      "fear_total": 24,
       "hits": 42,
       "greed_counts": {
-        "상승": 8,
+        "상승": 10,
         "급등": 3,
         "반등": 2,
-        "풀매수": 1,
+        "신고가": 2,
         "떡상": 1
       },
       "fear_counts": {
-        "고점": 7,
-        "하락": 7,
+        "하락": 8,
         "악재": 5,
-        "폭락": 3,
+        "고점": 3,
+        "나락": 2,
         "떡락": 2,
-        "붕괴": 2,
-        "나락": 1
+        "폭락": 2,
+        "붕괴": 2
       },
-      "hot_posts": 20,
+      "hot_posts": 16,
       "dropped_posts": 11,
       "news": {
         "total": 100,
-        "hits": 119,
-        "positive_total": 56,
-        "negative_total": 63,
-        "score": 47.1,
+        "hits": 114,
+        "positive_total": 53,
+        "negative_total": 61,
+        "score": 46.5,
         "zone": "neutral",
         "label": "중립",
         "positive_counts": {
-          "반등": 26,
-          "상승": 20,
+          "반등": 25,
+          "상승": 18,
           "강세": 5,
           "급등": 3,
           "수혜": 1,
@@ -4011,10 +3836,10 @@
         },
         "negative_counts": {
           "급락": 28,
-          "하락": 13,
-          "우려": 9,
-          "약세": 5,
+          "하락": 11,
+          "우려": 10,
           "악재": 4,
+          "약세": 4,
           "쇼크": 2,
           "폭락": 1,
           "부진": 1
@@ -4022,7 +3847,7 @@
         "positive": [
           {
             "title": "뉴욕증시 11일 마감, 나스닥 1.09% 반등…다우는 4만 8,993.88 - 제민일보",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NdlNFbmxUU1R5N0xTS1QwWFpEN0ZJV3lsWmhjUHBJNUp4Ym5xY2IxMl8wRFB5OWdDMFF6NWRCaFFXUnlHdFVkdm9mWHEzQmJjYjdac29WTVA3QlRlak1OcmRVZUZndw?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iQjlCS2R2ZnpoRHE0aTAycUJKMjNzWGQyS250OU02WjZFVHpKTVdGTVk0UVg0UW1vLXZMVHpDWkVDVV9NUG1WM3U2TWZqSFYwaTFtU0xWdFFBUFpsZlhHYzcwOV9Sd0E?oc=5",
             "source": "제민일보",
             "provider": "google",
             "published": "2026-12-12T06:28:48+00:00",
@@ -4068,11 +3893,11 @@
             "negative": []
           },
           {
-            "title": "뉴욕증시 혼조 마감…기술주 반등에 나스닥 상승 - 연합뉴스 한민족센터",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HS1hORi1jaVdSbWhNN0RGdFJqQ0ZfaFN6aEZvQ2JoVmg3eEhOM0VxNVpfZ1h4S05xbUozNzk2cmJTc3RQRWd3UWJZMVZldkFjS0JnXzNMbENOLXJnNWhGMVNTZHR5RWVVSzBKQUxvcE9WSjd6?oc=5",
-            "source": "연합뉴스 한민족센터",
+            "title": "뉴욕증시 혼조 마감…기술주 반등에 나스닥 상승 - 연합뉴스TV",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1Q0RQUUdaN01WN05qZFhaVFJWTVBoSXh4NUdqdEdoS1I1VnJMclpxNUZMaThsc290YVBnTmQ1VHFLbGtQVW1GT0lkTkxpai1GUU5EVzR1Sjcta1lTdjRaMjh4RWpMUDg?oc=5",
+            "source": "연합뉴스TV",
             "provider": "google",
-            "published": "2026-12-12T00:14:07+00:00",
+            "published": "2026-12-12T00:14:00+00:00",
             "positive": [
               "상승",
               "반등"
@@ -4139,18 +3964,6 @@
         ],
         "negative": [
           {
-            "title": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감] - 머니투데이",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vLXNpVzFaa2lJVWQ2V3RnWElwU2F1WEhxc1VxRUxNb2ZXdGxkUzNubEtaZjRqU2M3alltUTNqdzZHNTV6bFhPbGdMQ1pQZ2RPSlh0TTJqUkZWeXVHMFU4NnNLYTNET3Ny0gFuQVVfeXFMTVBmQ1QySzRiZDVoZjhDTDJYN0hKSXhXLWFpTkZTcGhJM0xUckxCd0FyT2UzdUdHa1JNdjJuY2ltNV9PeHJWSE56Sk5ucUE4ZDlNZTlYQTc0WlRoY0V3dVdWblozRXZlLXNxS2I1eHc?oc=5",
-            "source": "머니투데이",
-            "provider": "google",
-            "published": "2026-12-12T12:49:22+00:00",
-            "positive": [],
-            "negative": [
-              "급락",
-              "쇼크"
-            ]
-          },
-          {
             "title": "뉴욕증시, 반도체주 반등·국제유가 급락에 투자심리 개선…나스닥 1.09%↑ - 산경투데이",
             "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93eVBBOEFwUjJNYlZveVNRRjJEZ2Rqd3VlQk5LNkhMV2RNZ19kN1EtNTYzWi1KTHM1ZC0zSUJGQXJaU2lKd096N285X05aWFFER2l6b0U5NmZzUHBhRWNXa1JGbzNyRm9Jdmk1MzhxQ1XSAXRBVV95cUxQNDNSWnk1Z2M2TXZBWDNiR1NGaVllVUdmNWhwOHBoOE51NGFRelpOME12ZkNKTzBDbHUxYlBCWFR6OGIxYU80bnV0amtOVHZwQmI3QXl6V0plcWxmLVRtbGU4eVE1dUdjVEUyaWNtWGZNRllhRg?oc=5",
             "source": "산경투데이",
@@ -4188,22 +4001,22 @@
             ]
           },
           {
-            "title": "뉴욕증시, 혼조 마감...유가급락 속 기술주 반발매수 나스닥 1.1%↑ - JTBC",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDdE9IcmNMczZFN3V0TXJ0ZG95cXV5eVd2Y1RGNFBHdVV5WC1WcGVtUGw1azFMdFBYNDNYVHV2RTVrdXdiWWNYSHVYSi11ZTdJUHg3cg?oc=5",
-            "source": "JTBC",
+            "title": "뉴욕증시, 유가 6%급락 속 혼조 마감...나스닥 1.1%↑ - 뉴스톱",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qWkRrT3pqTzk5b0RlWVY2TjBGYngtak11VHlJaWc5d2E2NFhxLWszdEE4UThPZENFc0dtSGg1Wk5UQU1zRFM3a0l4M2p2WDc5VUpRUkdxLWwzdHBhZFE?oc=5",
+            "source": "뉴스톱",
             "provider": "google",
-            "published": "2026-12-11T23:25:00+00:00",
+            "published": "2026-12-11T22:59:52+00:00",
             "positive": [],
             "negative": [
               "급락"
             ]
           },
           {
-            "title": "뉴욕증시, 유가 6%급락 속 혼조 마감...나스닥 1.1%↑ - 뉴스톱",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qWkRrT3pqTzk5b0RlWVY2TjBGYngtak11VHlJaWc5d2E2NFhxLWszdEE4UThPZENFc0dtSGg1Wk5UQU1zRFM3a0l4M2p2WDc5VUpRUkdxLWwzdHBhZFE?oc=5",
-            "source": "뉴스톱",
+            "title": "뉴욕증시, 기술주 반발매수로 나스닥 1.1%↑ 이스라엘 네타냐후 퇴진에 국제유가 6% 급락 - 중소기업신문",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWLVVidWdsUjhaTlRPX3liOVJpdU1JdHRNUWdRT3c4by1PaGlhTWxoVlY4dHRxVklSVVhKRGljcGl3bTE4TmZmVjVlenlnOEFFdU1vWEhKOHhZVHRveGhreTByOWxWb0dLekZ4bVlR?oc=5",
+            "source": "중소기업신문",
             "provider": "google",
-            "published": "2026-12-11T22:59:52+00:00",
+            "published": "2026-12-11T22:36:13+00:00",
             "positive": [],
             "negative": [
               "급락"
@@ -4258,6 +4071,17 @@
             "negative": [
               "급락"
             ]
+          },
+          {
+            "title": "뉴욕증시, 유가 급락에 숨 돌려 혼조…나스닥 1.09%↑ - 뉴스핌",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RQmg0dl9xbGFWaWVVVTJPeUdLS0FsbTQwQnJpVkhndFpZZnJPaHF6SWpoUHJEQjV6ODVIekticlEtc3F1eW9Rblo2QmVIVVJlWGFMcGN1Z01jdzk5?oc=5",
+            "source": "뉴스핌",
+            "provider": "google",
+            "published": "2026-12-11T21:21:00+00:00",
+            "positive": [],
+            "negative": [
+              "급락"
+            ]
           }
         ],
         "error": null
@@ -4283,7 +4107,7 @@
           "fear": [
             "하락"
           ],
-          "views": 9310,
+          "views": 9326,
           "votes": 5,
           "comments": 11
         },
@@ -4295,7 +4119,7 @@
             "반등"
           ],
           "fear": [],
-          "views": 1431,
+          "views": 1447,
           "votes": 2,
           "comments": 14
         },
@@ -4351,51 +4175,27 @@
         },
         {
           "title": "니네들은 역사가 된거다 나스닥 다시는 돌아오지못할 최고점에 투자",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18803491&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=1",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18803491&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=3",
           "source": "dc_stockus",
           "greed": [],
           "fear": [
             "고점"
           ],
-          "views": 133,
+          "views": 140,
           "votes": 2,
           "comments": 5
         },
         {
-          "title": "나스닥 상승장으로 돌아선 거냐?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18801245&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=3",
+          "title": "올해 제일 어려웠던 시점... 미국채10년물, 나스닥 신고가",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18807156&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=2",
           "source": "dc_stockus",
           "greed": [
-            "상승"
+            "신고가"
           ],
           "fear": [],
-          "views": 106,
-          "votes": 0,
-          "comments": 2
-        },
-        {
-          "title": "나스닥이 고점대비 20%, 30% 빠지는게 엄청큰거라는데",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18801331&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=3",
-          "source": "dc_stockus",
-          "greed": [],
-          "fear": [
-            "고점"
-          ],
-          "views": 179,
+          "views": 143,
           "votes": 1,
-          "comments": 7
-        },
-        {
-          "title": "속보) 나스닥 100 상승폭 1.5%로 확대",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4087763&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=1",
-          "source": "dc_krstock",
-          "greed": [
-            "상승"
-          ],
-          "fear": [],
-          "views": 352,
-          "votes": 0,
-          "comments": 1
+          "comments": 2
         },
         {
           "title": "나스닥선물 -1.3% 떡락중ㄷㄷ",
@@ -4410,40 +4210,40 @@
           "comments": 5
         },
         {
-          "title": "나스닥 딱 좋게 상승하네",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4087748&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=1",
+          "title": "올해 제일 어려웠던 시점... 미국채10년물, 나스닥 신고가",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4090194&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=1",
           "source": "dc_krstock",
           "greed": [
-            "상승"
+            "신고가"
           ],
           "fear": [],
-          "views": 158,
+          "views": 89,
           "votes": 0,
-          "comments": 1
+          "comments": 2
         },
         {
           "title": "나스닥은 별로 안떨어진게 ㄹㅇ 악재지",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18803883&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=1",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18803883&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=3",
           "source": "dc_stockus",
           "greed": [],
           "fear": [
             "악재"
           ],
-          "views": 146,
+          "views": 152,
           "votes": 0,
           "comments": 8
         },
         {
-          "title": "빚 없이 그냥 돈 열심히 모아서 나스닥 대운지떄 풀매수해야지 ㄹㅇ;;",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18799277&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=4",
-          "source": "dc_stockus",
+          "title": "속보) 나스닥 100 상승폭 1.5%로 확대",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4087763&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=1",
+          "source": "dc_krstock",
           "greed": [
-            "풀매수"
+            "상승"
           ],
           "fear": [],
-          "views": 107,
+          "views": 368,
           "votes": 0,
-          "comments": null
+          "comments": 1
         },
         {
           "title": "나스닥IMF 부도행 서학개미 개폭망 나락",
@@ -4458,6 +4258,55 @@
           "comments": 3
         },
         {
+          "title": "나스닥 딱 좋게 상승하네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4087748&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=1",
+          "source": "dc_krstock",
+          "greed": [
+            "상승"
+          ],
+          "fear": [],
+          "views": 158,
+          "votes": 0,
+          "comments": 1
+        },
+        {
+          "title": "환율 하락 포함 S&P500, 나스닥100 근황",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18802101&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=4",
+          "source": "dc_stockus",
+          "greed": [],
+          "fear": [
+            "하락"
+          ],
+          "views": 194,
+          "votes": 1,
+          "comments": 4
+        },
+        {
+          "title": "정보 : 지난주엔 위켄나스닥이 1.2% 상승했었다.",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18806702&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=2",
+          "source": "dc_stockus",
+          "greed": [
+            "상승"
+          ],
+          "fear": [],
+          "views": 127,
+          "votes": 0,
+          "comments": 1
+        },
+        {
+          "title": "젤큰악재는 나스닥은 하락장 오지도 않았단거임",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4083910&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=4",
+          "source": "dc_krstock",
+          "greed": [],
+          "fear": [
+            "하락",
+            "악재"
+          ],
+          "views": 76,
+          "votes": 2,
+          "comments": null
+        },
+        {
           "title": "거래량 다 죽어서 나스닥 반등해도 반응을 안하네..",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4083898&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=4",
           "source": "dc_krstock",
@@ -4470,16 +4319,16 @@
           "comments": null
         },
         {
-          "title": "환율 하락 포함 S&P500, 나스닥100 근황",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18802101&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=2",
-          "source": "dc_stockus",
+          "title": "나스닥이 하락인데 국장이 상승장이라 했던",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4083924&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=4",
+          "source": "dc_krstock",
           "greed": [],
           "fear": [
             "하락"
           ],
-          "views": 182,
-          "votes": 1,
-          "comments": 4
+          "views": 81,
+          "votes": 2,
+          "comments": null
         },
         {
           "title": "나스닥 상승분도 반영 못하네",
@@ -4489,56 +4338,31 @@
             "상승"
           ],
           "fear": [],
-          "views": 40,
+          "views": 41,
           "votes": 0,
           "comments": null
         },
         {
-          "title": "젤큰악재는 나스닥은 하락장 오지도 않았단거임",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4083910&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=4",
-          "source": "dc_krstock",
+          "title": "애플만 나락가면 나스닥 저점온데도 ㅇㅇ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18805513&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=2",
+          "source": "dc_stockus",
           "greed": [],
           "fear": [
-            "하락",
-            "악재"
+            "나락"
           ],
-          "views": 75,
-          "votes": 2,
-          "comments": null
+          "views": 134,
+          "votes": 0,
+          "comments": 3
         },
         {
-          "title": "나스닥 주봉 이평 200일 안닿으면 상승 뒤져도안나온다 말했다",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18802053&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=2",
+          "title": "진짜 나스닥 왜 상승장 아님??존나 이해안됨",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18810224&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=1",
           "source": "dc_stockus",
           "greed": [
             "상승"
           ],
           "fear": [],
-          "views": 53,
-          "votes": 0,
-          "comments": null
-        },
-        {
-          "title": "나스닥이 하락인데 국장이 상승장이라 했던",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4083924&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=4",
-          "source": "dc_krstock",
-          "greed": [],
-          "fear": [
-            "하락"
-          ],
-          "views": 80,
-          "votes": 2,
-          "comments": null
-        },
-        {
-          "title": "나스닥대풀롱 반등장의 서막임?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18799498&s_type=search_subject&s_keyword=%EB%82%98%EC%8A%A4%EB%8B%A5&page=4",
-          "source": "dc_stockus",
-          "greed": [
-            "반등"
-          ],
-          "fear": [],
-          "views": 41,
+          "views": 51,
           "votes": 0,
           "comments": null
         },
@@ -4570,7 +4394,7 @@
         },
         {
           "key": "dc_stockus",
-          "count": 83,
+          "count": 84,
           "error": null,
           "unsupported": false
         },
@@ -4600,10 +4424,6 @@
         }
       ],
       "history": [
-        {
-          "ts": "2026-11-24 17:22",
-          "score": 55.3
-        },
         {
           "ts": "2026-11-25 02:08",
           "score": 34.1
@@ -4743,6 +4563,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 38.9
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 44.4
         }
       ],
       "daily": [
@@ -4893,8 +4717,8 @@
         },
         {
           "date": "2026-12-13",
-          "score": 38.9,
-          "n": 1
+          "score": 41.6,
+          "n": 2
         }
       ]
     }
@@ -5077,6 +4901,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 50.0
         }
       ],
       "daily": [
@@ -5133,7 +4961,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -5245,6 +5073,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 50.0
         }
       ],
       "daily": [
@@ -5281,7 +5113,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -5433,6 +5265,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 50.0
         }
       ],
       "daily": [
@@ -5489,7 +5325,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -5577,10 +5413,6 @@
         }
       ],
       "history": [
-        {
-          "ts": "2026-11-25 23:02",
-          "score": 46.2
-        },
         {
           "ts": "2026-11-26 07:49",
           "score": 46.2
@@ -5719,6 +5551,10 @@
         },
         {
           "ts": "2026-12-13 01:56",
+          "score": 46.2
+        },
+        {
+          "ts": "2026-12-13 15:48",
           "score": 46.2
         }
       ],
@@ -5871,7 +5707,7 @@
         {
           "date": "2026-12-13",
           "score": 46.2,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -6031,6 +5867,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 50.0
         }
       ],
       "daily": [
@@ -6097,7 +5937,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -6170,10 +6010,6 @@
         }
       ],
       "history": [
-        {
-          "ts": "2026-11-25 23:02",
-          "score": 50.0
-        },
         {
           "ts": "2026-11-26 07:49",
           "score": 50.0
@@ -6312,6 +6148,10 @@
         },
         {
           "ts": "2026-12-13 01:56",
+          "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
           "score": 50.0
         }
       ],
@@ -6464,7 +6304,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -6616,6 +6456,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 50.0
         }
       ],
       "daily": [
@@ -6672,7 +6516,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -6760,6 +6604,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 50.0
         }
       ],
       "daily": [
@@ -6776,7 +6624,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -6903,6 +6751,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 46.2
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 46.2
         }
       ],
       "daily": [
@@ -6939,7 +6791,7 @@
         {
           "date": "2026-12-13",
           "score": 46.2,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -7012,10 +6864,6 @@
         }
       ],
       "history": [
-        {
-          "ts": "2026-11-25 23:02",
-          "score": 50.0
-        },
         {
           "ts": "2026-11-26 07:49",
           "score": 50.0
@@ -7154,6 +7002,10 @@
         },
         {
           "ts": "2026-12-13 01:56",
+          "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
           "score": 50.0
         }
       ],
@@ -7306,7 +7158,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -7386,6 +7238,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 50.0
         }
       ],
       "daily": [
@@ -7397,7 +7253,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -7489,6 +7345,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 50.0
         }
       ],
       "daily": [
@@ -7510,7 +7370,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -7583,10 +7443,6 @@
         }
       ],
       "history": [
-        {
-          "ts": "2026-11-25 23:02",
-          "score": 50.0
-        },
         {
           "ts": "2026-11-26 07:49",
           "score": 50.0
@@ -7725,6 +7581,10 @@
         },
         {
           "ts": "2026-12-13 01:56",
+          "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
           "score": 50.0
         }
       ],
@@ -7872,7 +7732,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -7960,6 +7820,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 50.0
         }
       ],
       "daily": [
@@ -7976,7 +7840,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -7987,14 +7851,15 @@
       "group_desc": "DRAM/NAND",
       "sector": "반도체",
       "current_level": 175900.0,
-      "score": 60.0,
+      "score": 61.9,
       "zone": "greed",
       "label": "탐욕",
-      "total_posts": 43,
-      "greed_total": 6,
+      "total_posts": 53,
+      "greed_total": 7,
       "fear_total": 2,
       "greed_counts": {
         "떡상": 3,
+        "불장": 1,
         "반등": 1,
         "상승": 1,
         "호재": 1
@@ -8002,20 +7867,20 @@
       "fear_counts": {
         "손절": 2
       },
-      "hot_posts": 4,
-      "dropped_posts": 0,
+      "hot_posts": 6,
+      "dropped_posts": 1,
       "evidence": [
         {
-          "title": "삼성전자일주일째 공매도 줄어들고 있는데 추세 상승전환으로 생각됩니다.",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&page=3&divpage=1&search_type=sub_memo&keyword=%BB%EF%BC%BA%C0%FC%C0%DA&no=466330",
-          "source": "ppomppu",
+          "title": "삼성전자 2027년 대떡상 시나리오.txt",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4089158&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
+          "source": "dc_krstock",
           "greed": [
-            "상승"
+            "떡상"
           ],
           "fear": [],
-          "views": 1780,
-          "votes": 1,
-          "comments": 13
+          "views": 636,
+          "votes": 4,
+          "comments": 10
         },
         {
           "title": "삼성전자sk하이닉스 손절들 많이 나오겠네요",
@@ -8030,16 +7895,16 @@
           "comments": 6
         },
         {
-          "title": "삼성전자 2027년 대떡상 시나리오.txt",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4089158&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
-          "source": "dc_krstock",
+          "title": "삼성전자일주일째 공매도 줄어들고 있는데 추세 상승전환으로 생각됩니다.",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&page=3&divpage=1&search_type=sub_memo&keyword=%BB%EF%BC%BA%C0%FC%C0%DA&no=466330",
+          "source": "ppomppu",
           "greed": [
-            "떡상"
+            "상승"
           ],
           "fear": [],
-          "views": 489,
-          "votes": 4,
-          "comments": 8
+          "views": 1780,
+          "votes": 1,
+          "comments": 13
         },
         {
           "title": "일단 오늘 들어간 삼성전자 손절침",
@@ -8049,7 +7914,7 @@
           "fear": [
             "손절"
           ],
-          "views": 183,
+          "views": 184,
           "votes": 0,
           "comments": 1
         },
@@ -8073,9 +7938,21 @@
             "호재"
           ],
           "fear": [],
-          "views": 155,
+          "views": 158,
           "votes": 0,
           "comments": 1
+        },
+        {
+          "title": "산타랠리~내년1월말(삼성전자 주주환원)까지 불장이라 본다",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4089734&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
+          "source": "dc_krstock",
+          "greed": [
+            "불장"
+          ],
+          "fear": [],
+          "views": 177,
+          "votes": 0,
+          "comments": null
         }
       ],
       "per_source": [
@@ -8087,13 +7964,13 @@
         },
         {
           "key": "dc_krstock",
-          "count": 12,
+          "count": 20,
           "error": null,
           "unsupported": false
         },
         {
           "key": "dc_stockus",
-          "count": 6,
+          "count": 8,
           "error": null,
           "unsupported": false
         },
@@ -8144,6 +8021,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 60.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 61.9
         }
       ],
       "daily": [
@@ -8159,8 +8040,8 @@
         },
         {
           "date": "2026-12-13",
-          "score": 60.0,
-          "n": 1
+          "score": 61.0,
+          "n": 2
         }
       ]
     },
@@ -8240,6 +8121,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 50.0
         }
       ],
       "daily": [
@@ -8251,7 +8136,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -8391,6 +8276,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 50.0
         }
       ],
       "daily": [
@@ -8437,7 +8326,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -8451,7 +8340,7 @@
       "score": 62.5,
       "zone": "greed",
       "label": "탐욕",
-      "total_posts": 16,
+      "total_posts": 19,
       "greed_total": 4,
       "fear_total": 0,
       "greed_counts": {
@@ -8522,7 +8411,7 @@
         },
         {
           "key": "dc_krstock",
-          "count": 1,
+          "count": 4,
           "error": null,
           "unsupported": false
         },
@@ -8564,10 +8453,6 @@
         }
       ],
       "history": [
-        {
-          "ts": "2026-11-25 23:02",
-          "score": 62.5
-        },
         {
           "ts": "2026-11-26 07:49",
           "score": 62.5
@@ -8706,6 +8591,10 @@
         },
         {
           "ts": "2026-12-13 01:56",
+          "score": 62.5
+        },
+        {
+          "ts": "2026-12-13 15:48",
           "score": 62.5
         }
       ],
@@ -8858,7 +8747,7 @@
         {
           "date": "2026-12-13",
           "score": 62.5,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -9003,6 +8892,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 42.9
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 42.9
         }
       ],
       "daily": [
@@ -9044,7 +8937,7 @@
         {
           "date": "2026-12-13",
           "score": 42.9,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -9136,6 +9029,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 50.0
         }
       ],
       "daily": [
@@ -9157,7 +9054,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -9269,6 +9166,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 50.0
         }
       ],
       "daily": [
@@ -9305,7 +9206,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -9433,10 +9334,6 @@
         }
       ],
       "history": [
-        {
-          "ts": "2026-11-25 23:02",
-          "score": 50.0
-        },
         {
           "ts": "2026-11-26 07:49",
           "score": 50.0
@@ -9576,6 +9473,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 50.0
         }
       ],
       "daily": [
@@ -9712,7 +9613,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -9807,6 +9708,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 46.2
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 46.2
         }
       ],
       "daily": [
@@ -9818,7 +9723,7 @@
         {
           "date": "2026-12-13",
           "score": 46.2,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -10022,6 +9927,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 50.0
         }
       ],
       "daily": [
@@ -10108,7 +10017,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -10197,10 +10106,6 @@
       ],
       "history": [
         {
-          "ts": "2026-11-25 23:02",
-          "score": 53.8
-        },
-        {
           "ts": "2026-11-26 07:49",
           "score": 53.8
         },
@@ -10338,6 +10243,10 @@
         },
         {
           "ts": "2026-12-13 01:56",
+          "score": 53.8
+        },
+        {
+          "ts": "2026-12-13 15:48",
           "score": 53.8
         }
       ],
@@ -10490,7 +10399,7 @@
         {
           "date": "2026-12-13",
           "score": 53.8,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -10564,10 +10473,6 @@
       ],
       "history": [
         {
-          "ts": "2026-11-25 23:02",
-          "score": 50.0
-        },
-        {
           "ts": "2026-11-26 07:49",
           "score": 50.0
         },
@@ -10705,6 +10610,10 @@
         },
         {
           "ts": "2026-12-13 01:56",
+          "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
           "score": 50.0
         }
       ],
@@ -10857,7 +10766,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -10903,7 +10812,7 @@
           "fear": [
             "고점"
           ],
-          "views": 67,
+          "views": 68,
           "votes": 0,
           "comments": null
         },
@@ -10978,6 +10887,10 @@
         {
           "ts": "2026-12-13 01:56",
           "score": 40.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
+          "score": 40.0
         }
       ],
       "daily": [
@@ -10989,7 +10902,7 @@
         {
           "date": "2026-12-13",
           "score": 40.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -11062,10 +10975,6 @@
         }
       ],
       "history": [
-        {
-          "ts": "2026-11-25 23:02",
-          "score": 50.0
-        },
         {
           "ts": "2026-11-26 07:49",
           "score": 50.0
@@ -11204,6 +11113,10 @@
         },
         {
           "ts": "2026-12-13 01:56",
+          "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
           "score": 50.0
         }
       ],
@@ -11356,7 +11269,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -11430,10 +11343,6 @@
       ],
       "history": [
         {
-          "ts": "2026-11-25 23:02",
-          "score": 50.0
-        },
-        {
           "ts": "2026-11-26 07:49",
           "score": 50.0
         },
@@ -11571,6 +11480,10 @@
         },
         {
           "ts": "2026-12-13 01:56",
+          "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
           "score": 50.0
         }
       ],
@@ -11723,7 +11636,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -11797,10 +11710,6 @@
       ],
       "history": [
         {
-          "ts": "2026-11-25 23:02",
-          "score": 50.0
-        },
-        {
           "ts": "2026-11-26 07:49",
           "score": 50.0
         },
@@ -11938,6 +11847,10 @@
         },
         {
           "ts": "2026-12-13 01:56",
+          "score": 50.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
           "score": 50.0
         }
       ],
@@ -12090,7 +12003,7 @@
         {
           "date": "2026-12-13",
           "score": 50.0,
-          "n": 1
+          "n": 2
         }
       ]
     },
@@ -12204,10 +12117,6 @@
       ],
       "history": [
         {
-          "ts": "2026-11-25 23:02",
-          "score": 60.0
-        },
-        {
           "ts": "2026-11-26 07:49",
           "score": 60.0
         },
@@ -12345,6 +12254,10 @@
         },
         {
           "ts": "2026-12-13 01:56",
+          "score": 60.0
+        },
+        {
+          "ts": "2026-12-13 15:48",
           "score": 60.0
         }
       ],
@@ -12497,7 +12410,7 @@
         {
           "date": "2026-12-13",
           "score": 60.0,
-          "n": 1
+          "n": 2
         }
       ]
     }
